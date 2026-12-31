@@ -1,0 +1,2650 @@
+{
+ "personnes": {
+  "constantin": {
+   "pr": "Constantin Karydès",
+   "s": "M",
+   "nais": "26 mars 1907",
+   "nl": "Chatilare (Asie Mineure)",
+   "fi": "prouve",
+   "pere": "michelK",
+   "mere": "anastasie",
+   "note": "Né le 26 mars 1907 en Asie Mineure, dans un village écrit « Chatilare » à son mariage et « Chathilarari » à la naissance de Michel. À vingt ans, il est journalier, orphelin de père et de mère, et vit à Marseille, quartier Sainte-Marthe. Il épouse Hélène le 31 mai 1927. En 1931, il est tonnelier dans une brasserie et loge aussi son frère Nicolas et sa belle-mère.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026",
+    "Archives municipales de Marseille, naissances 1927, acte n° 468, copie intégrale reçue le 30 décembre 2026",
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
+    "Archives municipales de Marseille, 4 E 279, table annuelle 1927, vue 51",
+    "Archives municipales de Marseille, 3 E 149, vue 31 : acte n° 57, registre 7, 31 mai 1927 (« 57 » et « mai » sont une lecture incertaine)"
+   ],
+   "documents": [
+    "d32",
+    "d33",
+    "d01",
+    "d02",
+    "d19"
+   ]
+  },
+  "constantin_f0": {
+   "pr": "Nicolas Karydes",
+   "s": "M",
+   "nais": "vers 1909",
+   "nl": "Smyrne (Izmir), Turquie",
+   "fi": "prouve",
+   "note": "Frère de Constantin d'après le recensement de 1931, donc fils de Michel Karydès et d'Anastasie Abadji. Né à Smyrne. En 1931, il est journalier dans une brasserie et vit chez son frère. Un Nicolas Karides né à Smyrne le 15 décembre 1910 est mort à Marseille le 30 août 1994 : ce serait la même personne.",
+   "sources": [
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
+    "Archives des Bouches-du-Rhône, 1 R 1743, matricule 8048, classe 1930",
+    "INSEE, fichier des décès 1994, Marseille 12e"
+   ],
+   "documents": [
+    "d19",
+    "d09"
+   ]
+  },
+  "constantin_c0": {
+   "pr": "Henri Karydes",
+   "s": "M",
+   "nais": "7 mai 1934",
+   "nl": "Marseille (13)",
+   "dec": "27 octobre 1938",
+   "dl": "Marseille, Saint-Joseph",
+   "age": "4 ans",
+   "fi": "hyp",
+   "note": "Mort à quatre ans chez ses parents, impasse Étienne-Solare à Saint-Joseph. Que ce Nicolas soit le frère de Constantin est très probable, pas encore prouvé.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1938, acte n° 665"
+   ],
+   "documents": [
+    "d09"
+   ]
+  },
+  "helene": {
+   "pr": "Hélène Caranicolas, épouse Karydes",
+   "s": "F",
+   "nais": "13 janvier 1909",
+   "nl": "Smyrne (Izmir), Turquie",
+   "dec": "31 mars 2012",
+   "dl": "Marseille 15e, très probable",
+   "fi": "prouve",
+   "pere": "nicolasC",
+   "mere": "penelope",
+   "note": "Née à Smyrne le 13 janvier 1909. Elle vit 43, rue d'Aubagne quand elle épouse Constantin, à dix-huit ans : l'acte lui en donne vingt. Elle signe en grec, « Eléni Karanikóla ». Le fichier des décès connaît une Hélène Caranicolas née à Smyrne un 13 janvier, morte à Marseille le 31 mars 2012. Il écrit 1919 au lieu de 1909, mais le nom, le jour, le mois et la ville sont les mêmes : c'est très probablement elle, morte à cent trois ans.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026",
+    "Archives municipales de Marseille, naissances 1927, acte n° 468, copie intégrale reçue le 30 décembre 2026",
+    "INSEE, fichier des décès 2012, Marseille 15e, acte n° 353",
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
+    "Archives municipales de Marseille, 3 E 149, vue 31",
+    "INSEE, fichier des décès 2012, Marseille 15e, acte n° 353 (l'homonyme)"
+   ],
+   "documents": [
+    "d32",
+    "d33",
+    "d01",
+    "d19",
+    "d02"
+   ]
+  },
+  "thierry_f5": {
+   "s": "M",
+   "nais": "9 janvier 1954",
+   "nl": "Marseille (13)",
+   "dec": "25 septembre 1997",
+   "dl": "Vitrolles (13)",
+   "age": "43 ans",
+   "fi": "declare",
+   "note": "Né en 1954, quand Michel avait 26 ans, et mort à Vitrolles.",
+   "sources": [
+    "INSEE, fichier des décès 1998, Vitrolles, acte n° 00186"
+   ],
+   "documents": []
+  },
+  "thierry_f6": {
+   "pr": "Marie-France Hélène Karydes, épouse Boggio",
+   "s": "F",
+   "nais": "6 novembre 1957",
+   "nl": "Marseille (13)",
+   "dec": "5 juin 2025",
+   "dl": "Plan-d'Orgon (13)",
+   "age": "67 ans",
+   "fi": "declare",
+   "note": "Née en 1957, quand Michel avait 30 ans. Son deuxième prénom, Hélène, est aussi celui de l'épouse de Constantin. La cérémonie a eu lieu à Orange le 17 juin 2025.",
+   "sources": [
+    "INSEE, fichier des décès juin 2025, Plan-d'Orgon, acte n° 22"
+   ],
+   "documents": []
+  },
+  "thierry_c0": {
+   "s": "M",
+   "nais": "24 juillet 1978",
+   "nl": "Marseille (13)",
+   "dec": "22 août 2010",
+   "dl": "Mâcon (71)",
+   "age": "32 ans",
+   "fi": "hyp",
+   "note": "Né en 1978, il est de la génération de Grégoire. Ses parents ne sont pas identifiés. Son acte de naissance ou de décès peut les nommer.",
+   "sources": [
+    "INSEE, fichier des décès 2010, Mâcon, acte n° 524"
+   ],
+   "documents": []
+  },
+  "michel": {
+   "s": "M",
+   "nais": "26 octobre 1927",
+   "nl": "Marseille (13)",
+   "dec": "3 juillet 2016",
+   "dl": "Vitrolles (13)",
+   "age": "88 ans",
+   "fi": "prouve",
+   "pere": "constantin",
+   "mere": "helene",
+   "note": "Né rue Victor-Hugo le 26 octobre 1927 à dix-sept heures, chez la sage-femme Maria Palmier. Ses parents vivent alors rue Étienne-Dolet, à Sainte-Marthe. Il épouse Louise Lagana à Marseille le 22 février 1947. En marge de son acte de naissance : son mariage, puis son décès à Vitrolles.",
+   "sources": [
+    "Archives municipales de Marseille, naissances 1927, acte n° 468, copie intégrale reçue le 30 décembre 2026",
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
+    "INSEE, fichier des décès 2016, Vitrolles, acte n° 136"
+   ],
+   "documents": [
+    "d33",
+    "d19"
+   ]
+  },
+  "michel_f0": {
+   "s": "M",
+   "nais": "14 février 1931",
+   "nl": "Marseille (13)",
+   "dec": "21 février 2022",
+   "dl": "Marseille",
+   "age": "91 ans",
+   "fi": "prouve",
+   "note": "Frère de Michel. Le recensement de 1931 cite deux fils au foyer de Constantin et Hélène : Michel, né en 1927, et Nicolas, né à Marseille. La machine a lu « 1910 » pour ce Nicolas, une année impossible à l'âge de sa mère. Le fichier des décès donne un Nicolas Karydes né à Marseille le 14 février 1931 : il avait quelques semaines au moment du recensement.",
+   "sources": [
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
+    "INSEE, fichier des décès 2022, Marseille 15e, acte n° 253"
+   ],
+   "documents": [
+    "d19"
+   ]
+  },
+  "michel_f1": {
+   "pr": "Espérance Stéphanie Karydes, née Cabras",
+   "s": "F",
+   "nais": "19 octobre 1931",
+   "nl": "Marseille (13)",
+   "dec": "26 février 2026",
+   "dl": "Marseille 15e",
+   "age": "94 ans",
+   "fi": "hyp",
+   "note": "Elle est née la même année que Nicolas et morte dans le même arrondissement que lui, le 15e : elle est probablement sa femme. Aucun acte ne le prouve encore.",
+   "sources": [
+    "INSEE, fichier des décès 2026, Marseille 15e, acte n° 239 (Cabras, Espérance Stéphanie)"
+   ],
+   "documents": []
+  },
+  "michel_f2": {
+   "s": "F",
+   "nais": "29 juin 1938",
+   "nl": "Marseille (13)",
+   "dec": "17 août 2004",
+   "dl": "Istres (13)",
+   "age": "66 ans",
+   "fi": "hyp",
+   "note": "Née à Marseille en 1938, onze ans après Michel. Elle porte le prénom d'Hélène, l'épouse de Constantin, et a l'âge d'être leur fille. Elle pourrait aussi être celle de Nicolas, le frère de Constantin.",
+   "sources": [
+    "INSEE, fichier des décès 2004, Istres, acte n° 10EE"
+   ],
+   "documents": []
+  },
+  "louise": {
+   "pr": "Louise Henriette Lagana, épouse Karydes",
+   "s": "F",
+   "nais": "30 décembre 1928",
+   "nl": "Marseille (13)",
+   "dec": "17 juin 2026",
+   "dl": "Marseille 15e",
+   "age": "97 ans",
+   "fi": "prouve",
+   "pere": "antonio",
+   "mere": "antoinette",
+   "note": "Elle épouse Michel Karydes à Marseille le 22 février 1947, à dix-huit ans : le mariage est noté en marge de l'acte de naissance de Michel. Le recensement de 1936 la montre enfant chez ses parents, Antoine Lagana et Antoinette.",
+   "sources": [
+    "Archives municipales de Marseille, naissances 1927, acte n° 468, copie intégrale reçue le 30 décembre 2026",
+    "INSEE, fichier des décès 2026, Marseille 15e, acte n° 618 (Lagana, Louise Henriette)",
+    "liti.fr, décès publiés du 15 au 21 juin 2026 : obsèques le 22 juin 2026, code postal 13127 (Vitrolles)"
+   ],
+   "documents": [
+    "d04",
+    "d33",
+    "d06"
+   ]
+  },
+  "louise_f0": {
+   "s": "M",
+   "nais": "9 février 1926",
+   "nl": "Marseille (13)",
+   "dec": "22 juin 1939",
+   "dl": "Marseille, avenue du Prado",
+   "age": "13 ans",
+   "fi": "prouve",
+   "note": "Fils d'Antonio Lagana et de Marie Antoinette Sourd, donc frère de Louise.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1939, acte n° 489"
+   ],
+   "documents": []
+  },
+  "antonio": {
+   "pr": "Antonio (Antoine) Lagana",
+   "s": "M",
+   "nais": "8 juin 1896",
+   "nl": "Scafati, près de Naples (Italie)",
+   "dec": "27 novembre 1949",
+   "dl": "Marseille, boulevard Massenet",
+   "age": "53 ans",
+   "fi": "prouve",
+   "pere": "francesco",
+   "mere": "antonietta",
+   "note": "Jardinier. Au recensement de 1936, Louise Lagana, née en 1928, vit chez son père Antoine, jardinier né en Italie, et sa mère Antoinette. Métier, pays et prénom de l'épouse correspondent à l'acte de décès d'Antonio. La transcription automatique du recensement contient des erreurs : elle lit « Cafadi » pour Scafati et 1876 pour 1896.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1949, acte n° 766",
+    "Recensement de 1936, Marseille, page 9539-2, ligne 30 (FranceArchives, projet SocFace)",
+    "Recensement de 1931, Marseille, page 17118 : Antoine Lagana, né en 1896 à « Scafetti », manœuvre"
+   ],
+   "documents": [
+    "d05",
+    "d06",
+    "d04"
+   ]
+  },
+  "antoinette": {
+   "s": "F",
+   "nais": "vers 1894",
+   "nl": "Hyères (83), à vérifier",
+   "fi": "prouve",
+   "note": "Épouse d'Antonio Lagana et mère de Louise. Le recensement de 1936 la dit née en 1894 à Hyères ; son nom y est mal transcrit (« Magena »). Son nom, Sourd, vient des actes de décès de son mari et de son fils Louis.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1949, acte n° 766 ; décès 1939, acte n° 489",
+    "Recensement de 1936, Marseille, page 9540-1, ligne 1 (FranceArchives)"
+   ],
+   "documents": [
+    "d05"
+   ]
+  },
+  "francesco": {
+   "s": "M",
+   "fi": "prouve",
+   "note": "Père d'Antonio, nommé dans son acte de décès.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1949, acte n° 766"
+   ],
+   "documents": [
+    "d05"
+   ]
+  },
+  "antonietta": {
+   "s": "F",
+   "fi": "prouve",
+   "note": "Mère d'Antonio, nommée dans son acte de décès. L'orthographe Femiani reste incertaine : la frappe est abîmée.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1949, acte n° 766"
+   ],
+   "documents": [
+    "d05"
+   ]
+  },
+  "rolande": {
+   "s": "F",
+   "nais": "2 juin 1941",
+   "nl": "Oran, Algérie",
+   "dec": "24 septembre 2014",
+   "dl": "Vitrolles (13)",
+   "age": "73 ans",
+   "fi": "declare",
+   "pere": "gregoire",
+   "mere": "dolores",
+   "note": "Son acte de naissance, à Oran en 1941, doit nommer ses deux parents.",
+   "sources": [
+    "INSEE, fichier des décès 2014, Vitrolles, acte n° 193"
+   ],
+   "documents": []
+  },
+  "rolande_f1": {
+   "s": "F",
+   "nais": "11 avril 1939",
+   "nl": "Département d'Oran, Algérie",
+   "dec": "7 décembre 2020",
+   "dl": "Montpellier (34)",
+   "age": "81 ans",
+   "fi": "declare",
+   "note": "Née deux ans avant elle dans le département d'Oran.",
+   "sources": [
+    "INSEE, fichier des décès 2020, Montpellier, acte n° 3999"
+   ],
+   "documents": []
+  },
+  "rolande_f2": {
+   "pr": "Marie-Jeanne Laval, née Rua",
+   "s": "F",
+   "nais": "12 février 1943",
+   "nl": "Oran, Algérie",
+   "dec": "25 octobre 2013",
+   "dl": "Mons (30)",
+   "age": "70 ans",
+   "fi": "declare",
+   "note": "Née à Oran vingt mois après elle. Même prénom, même jour de décès, même âge et même village que l'acte : c'est bien elle.",
+   "sources": [
+    "INSEE, fichier des décès 2013, Mons, acte n° 22"
+   ],
+   "documents": []
+  },
+  "rolande_f3": {
+   "s": "M",
+   "nais": "26 octobre 1954",
+   "nl": "Oran, Algérie",
+   "dec": "17 novembre 2004",
+   "dl": "Montpellier (34)",
+   "age": "50 ans",
+   "fi": "declare",
+   "note": "Né à Oran treize ans après elle, mort à Montpellier comme Viviane.",
+   "sources": [
+    "Fichier des décès de l'INSEE via matchID, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "joachin": {
+   "pr": "Joachin (Joaquim) Pla",
+   "s": "M",
+   "nais": "24 avril 1913",
+   "nl": "Canet lo Roig, Castellón (Espagne)",
+   "dec": "5 août 2006",
+   "dl": "Vendémian (34)",
+   "age": "93 ans",
+   "fi": "declare",
+   "pere": "joaquin",
+   "mere": "vicenta",
+   "note": "En 1936, il a 23 ans, il est cultivateur et vit avec ses parents à Plaissan, le village où habite aussi Ampère Boix. Ils s'y marient le 25 avril de cette même année, d'après la mention portée en marge de l'acte de naissance d'Ampère.",
+   "sources": [
+    "INSEE, fichier des décès 2006, Vendémian, acte n° 3",
+    "Recensement de 1936, Plaissan, page 4, ligne 2 (FranceArchives), où il est transcrit « Jacquin Pla », né en 1913 à « Cannet »"
+   ],
+   "documents": [
+    "d08"
+   ]
+  },
+  "joaquin": {
+   "pr": "Joachim (Joaquín) Pla",
+   "s": "M",
+   "nais": "1879",
+   "nl": "Canet lo Roig (Espagne)",
+   "dec": "1966",
+   "age": "87 ans",
+   "fi": "prouve",
+   "note": "Chef de famille à Plaissan en 1936, avec sa femme et son fils Joachin. La transcription automatique lit « Jacquin Ra », né à « Camnet » : c'est le même prénom que son fils, et le même foyer. L'orthographe exacte est à vérifier sur l'original. Un arbre Geneanet le donne né en 1879 et mort en 1966, dix ans de plus que ne le laissait croire le recensement : à vérifier. Aucun Pla n'apparaît à Plaissan avant 1936.",
+   "sources": [
+    "Recensement de 1936, Plaissan, page 3, ligne 30 (FranceArchives)",
+    "Arbre Geneanet mprostak, consulté le 28 décembre 2026",
+    "Liste de Canet lo Roig, 1379 (Archivo del Reino de Valencia, Maestre Racional, n° 11.774, via Raíces Reino de Valencia)"
+   ],
+   "documents": []
+  },
+  "vicenta": {
+   "pr": "Vicenta Verges, épouse Pla",
+   "s": "F",
+   "nais": "1887",
+   "nl": "Canet lo Roig probable (Espagne)",
+   "dec": "1969",
+   "age": "82 ans",
+   "fi": "prouve",
+   "note": "Mère de Joachin. Le recensement de 1936 la transcrivait « Niente », née en 1888 : la lecture « Vicenta » restait incertaine. Un arbre Geneanet confirme le prénom et donne enfin son nom de jeune fille, Verges, ainsi que ses dates, 1887-1969.",
+   "sources": [
+    "Recensement de 1936, Plaissan, page 4, ligne 1 (FranceArchives)",
+    "Arbre Geneanet mprostak, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere": {
+   "pr": "Ampère (Amparo) Boix",
+   "s": "F",
+   "nais": "22 novembre 1915",
+   "nl": "Mèze (34)",
+   "dec": "31 août 1998",
+   "dl": "Lodève (34)",
+   "age": "82 ans",
+   "fi": "declare",
+   "pere": "jacques",
+   "mere": "josephine",
+   "note": "Son acte de naissance est retrouvé : née le 22 novembre 1915 à six heures du soir, 28 rue Gambetta à Mèze, acte n° 60, sous le prénom espagnol Amparo. Son père, Jaime Boix, terrassier, vingt-huit ans, y est dit « originaire d'Albocacer, province de Castellón (Espagne) » Sa mère, Josepha Segarra, a vingt-cinq ans. Le père a déclaré l'enfant mais n'a pas pu signer, ne sachant pas écrire. En marge, une mention indique son mariage à Plaissan le 25 avril 1936 avec Joaquin Pla. Elle grandit à Plaissan : on l'y retrouve avec ses parents en 1921, 1931 et 1936.",
+   "sources": [
+    "Acte de naissance, Mèze, 22 novembre 1915, acte n° 60 (Archives départementales de l'Hérault, cote 3 E 162/32, vue 11)",
+    "INSEE, fichier des décès 1998, Lodève, acte n° 160 (au nom de Buix)",
+    "Recensements de Plaissan : 1921 ; 1931, page 24, ligne 15 ; 1936, page 20, ligne 23 (FranceArchives)"
+   ],
+   "documents": [
+    "d07",
+    "d08"
+   ]
+  },
+  "ampere_f0": {
+   "pr": "Teresa Boix",
+   "s": "F",
+   "nais": "3 juillet 1913",
+   "nl": "Albocàsser (Espagne)",
+   "dec": "16 mars 1997",
+   "dl": "Vannes (56)",
+   "age": "83 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. L'aînée, seule née en Espagne. Deux arbres Geneanet la rattachent à Jacques et Joséphine avec ces dates exactes : la piste de Vannes est donc la bonne. Elle a épousé José Miguel Segarra (1911-1966) et a eu quatre enfants. Elle a épousé José Miguel Segarra (1911-1966), son cousin germain, fils du frère de sa mère.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Vannes (56), acte n° 380",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f1": {
+   "pr": "Rosalie Yvonne Boix",
+   "s": "F",
+   "nais": "22 octobre 1917",
+   "nl": "Mèze (34)",
+   "dec": "19 janvier 2018",
+   "dl": "Plaissan (34)",
+   "age": "100 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Le recensement de 1936 confirme l'année et la commune de naissance. Elle a épousé Michel Mateu.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Plaissan, acte n° 2",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f2": {
+   "pr": "Marie Francisca Boix",
+   "s": "F",
+   "nais": "17 décembre 1919",
+   "nl": "Plaissan (34)",
+   "dec": "24 août 2009",
+   "dl": "Bédarieux (34)",
+   "age": "89 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Rapprochement par le prénom et le village. Le recensement de 1921 est transcrit « née en 1921 », ce qui reste à vérifier sur l'original.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Bédarieux, acte n° 97",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f3": {
+   "pr": "Lucie Yvonne Boix",
+   "s": "F",
+   "nais": "27 décembre 1922",
+   "nl": "Plaissan (34)",
+   "dec": "17 janvier 2006",
+   "dl": "Montpellier (34)",
+   "age": "83 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Rapprochement par le prénom et le village. Elle a épousé Armand André Pierre Salasc (1919-1993) à Montpellier le 28 décembre 1948.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Montpellier, acte n° 171",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f4": {
+   "pr": "Henri Boix",
+   "s": "M",
+   "nais": "27 avril 1925",
+   "nl": "Plaissan (34)",
+   "dec": "14 mars 2013",
+   "dl": "Plaissan (34)",
+   "age": "87 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Le recensement de 1936 confirme l'année de naissance. Il a épousé Jeanne, dite Jeannette, Cabrera.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Plaissan, acte n° 7",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f5": {
+   "pr": "Joseph Raymond Boix",
+   "s": "M",
+   "nais": "27 janvier 1927",
+   "nl": "Plaissan (34)",
+   "dec": "15 octobre 1995",
+   "dl": "Plaissan (34)",
+   "age": "68 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Rapprochement par le prénom et le village. Il a épousé une Marie.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Plaissan, acte n° 8",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f6": {
+   "pr": "Paquita Yvonne Boix",
+   "s": "F",
+   "nais": "3 juillet 1928",
+   "nl": "Plaissan (34)",
+   "dec": "6 février 2024",
+   "dl": "Saint-Georges-d'Orques (34)",
+   "age": "95 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Rapprochement par le prénom et le village. Un arbre cite une Yvonne Boix née en 1923, mariée à Jacques Rodriguez : c'est peut-être elle, avec une année approximative, ou une dixième enfant.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Saint-Georges-d'Orques, acte n° 9",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_f7": {
+   "pr": "Lucien François Boix",
+   "s": "M",
+   "nais": "1 avril 1932",
+   "nl": "Plaissan (34)",
+   "dec": "22 juillet 2023",
+   "dl": "Aspiran (34)",
+   "age": "91 ans",
+   "fi": "prouve",
+   "note": "Enfant de Jacques et Joséphine Boix, cité avec eux à Plaissan. Le plus jeune. Rapprochement par le prénom et le village. Il a épousé une Arlette.",
+   "sources": [
+    "Recensements de Plaissan, 1921, 1931 et 1936 (FranceArchives)",
+    "INSEE, fichier des décès, Aspiran, acte n° 39",
+    "Arbres Geneanet mprostak, milde34, aspiran et guibss, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "ampere_c0": {
+   "pr": "Yvon Germain Alexandre Boix",
+   "s": "M",
+   "nais": "2 mars 1952",
+   "nl": "Plaissan (34)",
+   "dec": "6 mars 2016",
+   "dl": "Béziers (34)",
+   "age": "64 ans",
+   "fi": "hyp",
+   "note": "Né à Plaissan, où vivaient Henri, Raymond et Lucien Boix. Il a l'âge d'être le fils de l'un d'eux. Aucun acte ne le prouve encore.",
+   "sources": [
+    "INSEE, fichier des décès 2016, Béziers, acte n° 317"
+   ],
+   "documents": []
+  },
+  "jacques": {
+   "pr": "Jacques Manuel (Jaime) Boix Pitarch",
+   "s": "M",
+   "nais": "9 octobre 1884",
+   "nl": "Albocàsser, Castellón (Espagne)",
+   "dec": "3 juillet 1942",
+   "dl": "Plaissan (34)",
+   "age": "57 ans",
+   "fi": "prouve",
+   "note": "Cultivateur à Plaissan. Prénommé Manuel en 1921, puis Jacques en 1931 et 1936 : même année de naissance, même lieu, même épouse et mêmes filles. Le lieu de naissance du foyer est transcrit « Albecourt », « Albeaur » et « Alberaeur ». Trois arbres Geneanet, dont deux descendants directs, le confirment : il est bien né à Albocàsser, le 9 octobre 1884, et il est mort à Plaissan le 3 juillet 1942 dans un accident de tracteur. Il est enterré à Plaissan. Son double nom espagnol, Boix Pitarch, donne le nom de sa mère : Pitarch. Un arbre cite comme source le livret de famille. L'acte de naissance de sa fille Ampère, en 1915, le dit terrassier et âgé de vingt-huit ans, ce qui ferait une naissance vers 1887 : trois ans d'écart avec la date des arbres. Les âges déclarés à l'état civil sont souvent approximatifs, mais le point reste à trancher par son acte de naissance.",
+   "sources": [
+    "Acte de naissance d'Ampère, Mèze, 22 novembre 1915 (Archives départementales de l'Hérault, 3 E 162/32)",
+    "Recensements de Plaissan : 1921, page 16, ligne 21 ; 1931 ; 1936, page 20, ligne 21 (FranceArchives)",
+    "Arbres Geneanet milde34 (Mathilde Thomé), mprostak et aspiran, consultés le 28 décembre 2026 ; source citée : livret de famille"
+   ],
+   "documents": [
+    "d07"
+   ]
+  },
+  "josephine": {
+   "pr": "Joséphine Josefa Segarra Bellmunt",
+   "s": "F",
+   "nais": "4 octobre 1889",
+   "nl": "Sarratella, Castellón (Espagne)",
+   "dec": "1976",
+   "dl": "enterrée à Plaissan (34)",
+   "age": "87 ans",
+   "fi": "prouve",
+   "pere": "francisco",
+   "mere": "rosa",
+   "note": "Mère d'Ampère. Son nom de jeune fille, longtemps inconnu, est Segarra Bellmunt. Le recensement de 1931 la disait née à « Sarnailla » : c'est Sarratella, un village voisin d'Albocàsser. L'acte de naissance d'Ampère, en 1915, la dit âgée de vingt-cinq ans, ce qui concorde avec une naissance en 1889 ou 1890. Elle a été naturalisée française par décret publié au Journal officiel du 25 décembre 1927, ce qui a rendu ses enfants mineurs français du même coup.",
+   "sources": [
+    "Recensements de Plaissan : 1921, page 16, ligne 22 ; 1931, page 24, ligne 13 ; 1936, page 20, ligne 22 (FranceArchives)",
+    "Arbres Geneanet milde34 (Mathilde Thomé) et mprostak, consultés le 28 décembre 2026",
+    "Décret de naturalisation, Journal officiel du 25 décembre 1927, page 12987, cité par l'arbre mprostak"
+   ],
+   "documents": [
+    "d07"
+   ]
+  },
+  "josephine_f0": {
+   "pr": "Francisco Segarra Bellmunt",
+   "s": "M",
+   "nais": "1883",
+   "dec": "1971",
+   "age": "88 ans",
+   "fi": "arbre",
+   "note": "Marié à Antonia Beltran (1883-1962). Le couple a eu au moins huit enfants, dont José Miguel, qui a épousé Teresa Boix, sa cousine germaine.",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c0": {
+   "s": "M",
+   "nais": "1911",
+   "dec": "1966",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Il a épousé Teresa Boix, sa cousine germaine, l'aînée des sœurs d'Ampère : les familles Segarra et Boix se sont donc alliées deux fois.",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c1": {
+   "s": "M",
+   "nais": "1903",
+   "dec": "vers 1923",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Mort vers vingt ans.",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c2": {
+   "s": "M",
+   "nais": "1912",
+   "dec": "1991",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Marié en 1935 à Virtudes Berthe Ramon (1912-2011).",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c3": {
+   "s": "M",
+   "nais": "1914",
+   "dec": "2014",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Centenaire. Marié en 1942 à Joséphine Alcacer (1916-1990).",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c4": {
+   "s": "M",
+   "nais": "1917",
+   "dec": "vers 1988",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran.",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c5": {
+   "s": "F",
+   "nais": "1919",
+   "dec": "2010",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Mariée vers 1937 à Marius Marceau Valentin (1913-1973).",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c6": {
+   "s": "F",
+   "nais": "1922",
+   "dec": "1933",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Morte à onze ans.",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "josephine_c7": {
+   "s": "F",
+   "nais": "1926",
+   "dec": "2021",
+   "fi": "arbre",
+   "note": "Enfant de Francisco Segarra Bellmunt et d'Antonia Beltran. Mariée en 1946 à François Saura (1922-1989).",
+   "sources": [
+    "Arbre Geneanet mprostak, L'Arbre de Valentin et Elsa, consulté le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "francisco": {
+   "pr": "Francisco Segarra Segarra",
+   "s": "M",
+   "nl": "Espagne",
+   "fi": "arbre",
+   "pere": "manuelS",
+   "mere": "augustina",
+   "note": "Père de Joséphine. Son double nom, Segarra Segarra, indique que ses deux parents portaient ce nom. Il a eu au moins quatre enfants, dont Francisco, né en 1883 et mort en 1971.",
+   "sources": [
+    "Arbres Geneanet milde34 (Mathilde Thomé) et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "rosa": {
+   "pr": "Rosa Bellmunt Sales",
+   "s": "F",
+   "nl": "Espagne",
+   "fi": "arbre",
+   "pere": "antonioB",
+   "mere": "mariaS",
+   "note": "Mère de Joséphine. Son double nom donne les deux familles dont elle vient : Bellmunt et Sales.",
+   "sources": [
+    "Arbres Geneanet milde34 (Mathilde Thomé) et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "manuelS": {
+   "s": "M",
+   "nl": "Espagne, province de Castellón",
+   "fi": "arbre",
+   "note": "Grand-père de Joséphine. Deux arbres Geneanet le citent, sans aucune date. Il appartient sans doute à la génération née vers 1830-1850.",
+   "sources": [
+    "Arbres Geneanet milde34 et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "augustina": {
+   "s": "F",
+   "nl": "Espagne, province de Castellón",
+   "fi": "arbre",
+   "note": "Grand-mère de Joséphine, épouse de Manuel Segarra. Elle portait le même nom que son mari : les Segarra étaient nombreux dans ces villages.",
+   "sources": [
+    "Arbres Geneanet milde34 et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "antonioB": {
+   "s": "M",
+   "nl": "Espagne, province de Castellón",
+   "fi": "arbre",
+   "note": "Grand-père de Joséphine du côté de sa mère. Cité sans dates par deux arbres Geneanet.",
+   "sources": [
+    "Arbres Geneanet milde34 et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "mariaS": {
+   "s": "F",
+   "nl": "Espagne, province de Castellón",
+   "fi": "arbre",
+   "note": "Grand-mère de Joséphine, épouse d'Antonio Bellmunt. Le nom Sales est courant à Albocàsser.",
+   "sources": [
+    "Arbres Geneanet milde34 et mprostak, consultés le 28 décembre 2026"
+   ],
+   "documents": []
+  },
+  "gregoire": {
+   "pr": "Grégoire Rua",
+   "s": "M",
+   "nais": "14 décembre 1913",
+   "nl": "Oran, Algérie",
+   "dec": "8 juin 1979",
+   "dl": "Montpellier",
+   "age": "65 ans",
+   "fi": "declare",
+   "pere": "miguel",
+   "mere": "anna",
+   "note": "Né à Oran le 14 décembre 1913, à quatorze heures, fils de Miguel Rua, charretier au faubourg Saint-Eugène, et d'Anna Fenoll. En marge de son acte : marié à Oran le 7 novembre 1935 avec Dolorès Garcia. Ses enfants connus, dont ceux nés à Oran, naissent à partir de 1939 : tout concorde. L'acte de naissance de Rolande, en 1941, apportera la preuve écrite de ce dernier lien. La date de décès vient d'un arbre Geneanet.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, naissances 1913, acte n° 3471",
+    "Arbre Geneanet youandmednamatch, pour le décès"
+   ],
+   "documents": [
+    "d14"
+   ]
+  },
+  "gregoire_f0": {
+   "pr": "Vincent Rua",
+   "s": "M",
+   "nais": "1910",
+   "nl": "Oran, Algérie",
+   "dec": "1911",
+   "fi": "arbre",
+   "note": "Fils aîné connu de Miguel et d'Anna, mort dans sa première année environ.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "gregoire_f1": {
+   "pr": "Michel Rua",
+   "s": "M",
+   "nais": "8 décembre 1911",
+   "nl": "Algérie",
+   "dec": "13 décembre 2010",
+   "dl": "Perpignan (66)",
+   "age": "99 ans",
+   "fi": "hyp",
+   "note": "Né en Algérie trois ans après le mariage de Miguel et d'Anna. Il porte la forme française du prénom de Miguel. Aucun acte ne le relie encore à eux.",
+   "sources": [
+    "INSEE, fichier des décès 2010, Perpignan"
+   ],
+   "documents": []
+  },
+  "dolores": {
+   "pr": "Dolorès Garcia",
+   "s": "F",
+   "nais": "1917",
+   "dec": "2005",
+   "age": "88 ans",
+   "fi": "hyp",
+   "note": "Elle est donc très probablement la mère de Rolande, de Viviane et de leurs frères et sœurs. Ses dates viennent d'un arbre Geneanet.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, naissances 1913, acte n° 3471, mention marginale",
+    "Arbre Geneanet youandmednamatch, pour les dates"
+   ],
+   "documents": [
+    "d14"
+   ]
+  },
+  "penelope": {
+   "pr": "Pénélope Routhouna, veuve Caranicolas",
+   "s": "F",
+   "nais": "vers 1882",
+   "nl": "Smyrne (Izmir), Turquie",
+   "fi": "prouve",
+   "note": "Mère d'Hélène, veuve de Nicolas Caranicolas. Elle est présente au mariage de 1927 et donne son accord. Elle signe en grec, « Pinelópi Karanikóla ». Son nom de jeune fille est lu « Routhouna », tel que l'a écrit l'employé français. En 1931, elle vit chez sa fille et son gendre.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026",
+    "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10"
+   ],
+   "documents": [
+    "d32",
+    "d19"
+   ]
+  },
+  "miguel": {
+   "pr": "Miguel Rua",
+   "s": "M",
+   "nais": "26 septembre 1886",
+   "nl": "Oran, Algérie",
+   "fi": "prouve",
+   "pere": "claudio",
+   "mere": "agustina",
+   "note": "Charretier à Oran. Né le 26 septembre 1886, il est reconnu par ses parents à leur mariage, deux ans plus tard. Il épouse Anna Fenoll le 2 septembre 1908. En 1913, ils vivent au faubourg Saint-Eugène, rue de Sidi Chami. Il signe « Mihel Rua ».",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1908, acte n° 525",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, acte de ses parents",
+    "Archives nationales d'outre-mer, état civil d'Oran, naissances 1913, acte n° 3471"
+   ],
+   "documents": [
+    "d17",
+    "d16",
+    "d14",
+    "d25"
+   ]
+  },
+  "miguel_f0": {
+   "pr": "Francisco Rua",
+   "s": "M",
+   "nais": "vers janvier 1881",
+   "nl": "Oran, Algérie",
+   "dec": "2 novembre 1882",
+   "dl": "Oran, Algérie",
+   "age": "22 mois",
+   "fi": "prouve",
+   "note": "Mort à six heures du matin le 2 novembre 1882, à vingt-deux mois. Son frère Agustin naît le même jour, à quatre heures de l'après-midi.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1882, acte n° 2060"
+   ],
+   "documents": [
+    "d22"
+   ]
+  },
+  "miguel_f1": {
+   "pr": "Agustin Rua",
+   "s": "M",
+   "nais": "2 novembre 1882",
+   "nl": "Oran, Algérie",
+   "dec": "1883",
+   "dl": "Oran, Algérie",
+   "fi": "prouve",
+   "note": "Né le jour même de la mort de son frère Francisco. L'index d'Oran signale le décès d'un Augustin Rua en 1883.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, naissances 1882, acte n° 1728",
+    "Archives nationales d'outre-mer, état civil d'Oran, index des décès 1883"
+   ],
+   "documents": [
+    "d21"
+   ]
+  },
+  "miguel_f2": {
+   "pr": "Claudio Rua, le fils",
+   "s": "M",
+   "nais": "23 août 1884",
+   "nl": "Oran, Algérie",
+   "dec": "12 juillet 1919",
+   "dl": "Oujda, Maroc",
+   "age": "34 ans",
+   "fi": "prouve",
+   "note": "Reconnu par ses parents à leur mariage, en 1888. Charretier, il épouse Pascuala Trinidad Vicedo à Oran le 24 juillet 1907. Il meurt à trente-quatre ans à Oujda, au Maroc.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano",
+    "Arbres Geneanet crismarc34 et nboisseron, pour le mariage et le décès"
+   ],
+   "documents": [
+    "d16"
+   ]
+  },
+  "miguel_f3": {
+   "pr": "Manuel Rua",
+   "s": "M",
+   "nais": "vers 1888",
+   "nl": "Oran, Algérie",
+   "dec": "26 juillet 1889",
+   "dl": "Oran, Algérie",
+   "age": "10 mois",
+   "fi": "prouve",
+   "note": "Mort à dix mois au faubourg Saint-Eugène.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1889, acte n° 1810"
+   ],
+   "documents": []
+  },
+  "miguel_f4": {
+   "pr": "Gregorio Rua",
+   "s": "M",
+   "nais": "vers 1890",
+   "nl": "Oran, Algérie",
+   "dec": "8 juillet 1891",
+   "dl": "Oran, Algérie",
+   "age": "13 mois",
+   "fi": "prouve",
+   "note": "Mort à treize mois.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1891, acte n° 1359"
+   ],
+   "documents": [
+    "d20"
+   ]
+  },
+  "anna": {
+   "pr": "Anna Fenoll",
+   "s": "F",
+   "nais": "26 juillet 1886",
+   "nl": "Sidi Bel Abbès, Algérie",
+   "fi": "prouve",
+   "pere": "victorino",
+   "mere": "isabel",
+   "note": "Née le 26 juillet 1886 route d'Oran, à Sidi Bel Abbès, à six heures du soir. Son mariage avec Miguel Rua est noté en marge de son acte de naissance. Elle a neuf frères et sœurs connus.",
+   "sources": [
+    "Archives nationales d'outre-mer, Sidi Bel Abbès, naissances 1886, acte n° 495",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1908, acte n° 525"
+   ],
+   "documents": [
+    "d17",
+    "d25",
+    "d14"
+   ]
+  },
+  "anna_f0": {
+   "pr": "Rosa Fenoll",
+   "s": "F",
+   "nais": "1883",
+   "nl": "Oran, Algérie",
+   "dec": "1911",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f1": {
+   "pr": "Maria de la Candelaria Fenoll",
+   "s": "F",
+   "nais": "1884",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f2": {
+   "pr": "Victor Fenoll",
+   "s": "M",
+   "nais": "1888",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f3": {
+   "pr": "Manuel Doroteo Fenoll",
+   "s": "M",
+   "nais": "1890",
+   "nl": "Oran, Algérie",
+   "dec": "1950",
+   "fi": "arbre",
+   "note": "Il porte le prénom de son grand-père.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f4": {
+   "pr": "Manuela Fenoll",
+   "s": "F",
+   "nais": "1893",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f5": {
+   "pr": "Marie Fenoll",
+   "s": "F",
+   "nais": "1894",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f6": {
+   "pr": "Juana Fenoll",
+   "s": "F",
+   "nais": "1895",
+   "nl": "Oran, Algérie",
+   "dec": "1896",
+   "fi": "arbre",
+   "note": "Morte dans sa première année environ.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f7": {
+   "pr": "Eugénie Mathilde Lucie Fenoll",
+   "s": "F",
+   "nais": "1897",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "anna_f8": {
+   "pr": "Claude Fenoll",
+   "s": "M",
+   "nais": "1899",
+   "nl": "Oran, Algérie",
+   "dec": "1959",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "claudio": {
+   "pr": "Claudio Rua",
+   "s": "M",
+   "nais": "1 juin 1855",
+   "nl": "Cualedro, Galice (Espagne)",
+   "fi": "prouve",
+   "pere": "joseR",
+   "mere": "dominga",
+   "note": "Né en Galice, il est journalier à Oran dès 1882. Quatre autres enfants meurent en bas âge. Sa signature, soulignée d'un long paraphe, revient sur chaque acte. Il est présent au mariage de Miguel en 1908.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1908, acte n° 525"
+   ],
+   "documents": [
+    "d15",
+    "d17",
+    "d21",
+    "d16",
+    "d20",
+    "d22"
+   ]
+  },
+  "agustina": {
+   "pr": "Agustina Rosano",
+   "s": "F",
+   "nais": "21 janvier 1851",
+   "nl": "Zarra (Espagne)",
+   "dec": "9 novembre 1906",
+   "dl": "Oran, Algérie",
+   "age": "55 ans",
+   "fi": "prouve",
+   "pere": "franciscoR",
+   "mere": "manuela",
+   "note": "Née à Zarra, en Espagne, elle vit à Oran avec ses parents. Elle y a au moins six enfants, dont deux seulement passent la petite enfance d'après les actes retrouvés.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1908, acte n° 525, pour le décès"
+   ],
+   "documents": [
+    "d15",
+    "d16",
+    "d17",
+    "d20",
+    "d21",
+    "d22"
+   ]
+  },
+  "agustina_f0": {
+   "pr": "Marcelina Rosano",
+   "s": "F",
+   "nais": "26 janvier 1851",
+   "nl": "Zarra (Espagne)",
+   "fi": "prouve",
+   "note": "Née à Zarra cinq jours après Agustina d'après les actes : ce sont très probablement des jumelles, et l'une des deux dates est mal recopiée. Elle épouse Jesus Marcelino Martinez à Oran le 20 juin 1888, six semaines avant le mariage d'Agustina.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Martinez et Rosano"
+   ],
+   "documents": [
+    "d28"
+   ]
+  },
+  "agustina_f1": {
+   "pr": "Francisca Trinidad Rosano",
+   "s": "F",
+   "nais": "20 décembre 1857",
+   "nl": "Zarra (Espagne)",
+   "fi": "prouve",
+   "note": "Elle épouse Ramon Pascual Mira, maçon né à Madrid, à Oran le 31 octobre 1878.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1878, Mira et Rosano"
+   ],
+   "documents": [
+    "d29"
+   ]
+  },
+  "joseR": {
+   "pr": "José Rua",
+   "s": "M",
+   "fi": "prouve",
+   "note": "Journalier à Cualedro. En avril 1886, il donne devant le juge de paix son consentement au mariage de son fils, parti en Algérie.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano"
+   ],
+   "documents": [
+    "d15"
+   ]
+  },
+  "dominga": {
+   "pr": "Dominga de Castro (écrit « Decastro »)",
+   "s": "F",
+   "dec": "18 novembre 1878",
+   "dl": "Cualedro, Galice (Espagne)",
+   "fi": "prouve",
+   "note": "Morte à Cualedro dix ans avant le mariage de son fils Claudio.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano"
+   ],
+   "documents": [
+    "d15"
+   ]
+  },
+  "franciscoR": {
+   "pr": "Francisco Rosano",
+   "s": "M",
+   "nais": "1812",
+   "dec": "1905",
+   "fi": "prouve",
+   "note": "Journalier, il vit à Oran à partir de 1878 au moins, et assiste au mariage de ses trois filles. Les années de naissance et de décès viennent d'un arbre Geneanet.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1878 et 1888",
+    "Arbre Geneanet nboisseron, pour les dates"
+   ],
+   "documents": [
+    "d15",
+    "d28",
+    "d29"
+   ]
+  },
+  "manuela": {
+   "pr": "Manuela Serafina Serrano",
+   "s": "F",
+   "fi": "prouve",
+   "note": "Elle vit à Oran en 1888 et assiste au mariage de sa fille Agustina.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Rua et Rosano"
+   ],
+   "documents": [
+    "d15",
+    "d28",
+    "d29"
+   ]
+  },
+  "victorino": {
+   "pr": "Victorino Fenoll",
+   "s": "M",
+   "nais": "25 avril 1847",
+   "nl": "Oran, Algérie",
+   "fi": "prouve",
+   "pere": "doroteo",
+   "mere": "rosaB",
+   "note": "D'origine espagnole mais né à Oran en 1847. Journalier, puis tripier comme son père d'après un arbre Geneanet. On l'appelle Victor : c'est ainsi qu'il signe. Il vit à Sidi Bel Abbès à la naissance d'Anna, en 1886, et assiste à son mariage en 1908.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1882, acte n° 52",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1908, acte n° 525",
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1898, acte n° 157",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": [
+    "d18",
+    "d17",
+    "d23",
+    "d25"
+   ]
+  },
+  "victorino_f0": {
+   "pr": "Doroteo Fenoll, le fils",
+   "s": "M",
+   "nais": "1843",
+   "dec": "vers 1900",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f1": {
+   "pr": "Diego Fenoll",
+   "s": "M",
+   "nais": "9 juin 1844",
+   "nl": "Oran, Algérie",
+   "fi": "prouve",
+   "note": "Journalier, il épouse Maria Candelaria Seba, couturière, le 9 janvier 1869. En 1896, il déclare la mort de sa mère.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1869, acte n° 5",
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1896, acte n° 2042"
+   ],
+   "documents": [
+    "d26",
+    "d24"
+   ]
+  },
+  "victorino_f2": {
+   "pr": "Raphaël Fenoll",
+   "s": "M",
+   "nais": "1848",
+   "nl": "Oran, Algérie",
+   "dec": "1849",
+   "fi": "arbre",
+   "note": "Mort en bas âge.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f3": {
+   "pr": "José Fenoll",
+   "s": "M",
+   "nais": "1851",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f4": {
+   "pr": "Josefa Fenoll",
+   "s": "F",
+   "nais": "1853",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f5": {
+   "pr": "José Fenoll (cadet)",
+   "s": "M",
+   "nais": "1855",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f6": {
+   "pr": "Manuela Fenoll",
+   "s": "F",
+   "nais": "1856",
+   "nl": "Oran, Algérie",
+   "dec": "1856",
+   "fi": "arbre",
+   "note": "Morte la même année.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f7": {
+   "pr": "Francisco Fenoll",
+   "s": "M",
+   "nais": "1861",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f8": {
+   "pr": "Manuel Fenoll",
+   "s": "M",
+   "nais": "1863",
+   "nl": "Oran, Algérie",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "victorino_f9": {
+   "pr": "Rosa Fenoll",
+   "s": "F",
+   "nais": "1867",
+   "nl": "Oran, Algérie",
+   "dec": "1911",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "isabel": {
+   "pr": "Isabel Trinidad Gonzalez",
+   "s": "F",
+   "nais": "19 novembre 1861",
+   "nl": "Carthagène (Espagne)",
+   "fi": "prouve",
+   "pere": "antonioG",
+   "mere": "josefaA",
+   "note": "Née à Carthagène, orpheline de mère à sept ans et de père à douze. Elle se marie à vingt ans à Oran, avec l'accord de son tuteur, Gregorio Cervantès, forgeron.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1882, acte n° 52"
+   ],
+   "documents": [
+    "d18",
+    "d17",
+    "d25"
+   ]
+  },
+  "doroteo": {
+   "pr": "Doroteo Fenoll",
+   "s": "M",
+   "nais": "vers 1823",
+   "nl": "Orihuela (Espagne)",
+   "dec": "28 janvier 1898",
+   "dl": "Oran, Algérie",
+   "age": "75 ans",
+   "fi": "prouve",
+   "pere": "joseF",
+   "mere": "josefaS",
+   "note": "Né à Orihuela, il est à Oran avec sa femme Rosa dès 1844, année de naissance de leur fils Diego. En 1869, un acte le dit tripier. Il meurt rue Médine, à soixante-quinze ans. C'est son fils Victorino, appelé Victor, qui vient déclarer sa mort. L'acte précise « sans renseignement » pour ses parents : leurs noms viennent d'un arbre Geneanet appuyé sur les registres d'Orihuela. Aucun acte vu ne les confirme encore.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1898, acte n° 157",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1869, acte n° 5",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1882, acte n° 52",
+    "Arbre Geneanet odileisa, pour les parents"
+   ],
+   "documents": [
+    "d18",
+    "d23",
+    "d26",
+    "d24"
+   ]
+  },
+  "doroteo_f0": {
+   "pr": "José Antonio Fenoll",
+   "s": "M",
+   "nais": "1811",
+   "nl": "Orihuela (Espagne)",
+   "dec": "26 octobre 1849",
+   "dl": "Oran, Algérie",
+   "age": "38 ans",
+   "fi": "prouve",
+   "note": "Journalier et veuf, il meurt à onze heures et demie du matin, « dans la maison paternelle ». L'acte nomme ses parents, José Fenoll et Josefa Soler.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1849, acte n° 1422",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "doroteo_f1": {
+   "pr": "Josefa Manuela Fenoll",
+   "s": "F",
+   "nais": "1816",
+   "nl": "Orihuela (Espagne)",
+   "dec": "19 février 1876",
+   "dl": "Oran, Algérie",
+   "age": "57 ans",
+   "fi": "prouve",
+   "note": "Épouse de Manuel Sanchez. Ses deux frères Mateo et Vicente déclarent sa mort ensemble. L'acte lui donne trois ans de moins que l'arbre Geneanet.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1876, acte n° 294",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": [
+    "d30"
+   ]
+  },
+  "doroteo_f2": {
+   "pr": "Vicente Fenoll",
+   "s": "M",
+   "nais": "1818",
+   "dec": "1884",
+   "fi": "prouve",
+   "note": "Journalier. En 1876, il déclare la mort de sa sœur Josefa et signe l'acte. L'acte lui donne soixante ans, donc une naissance vers 1816.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1876, acte n° 294",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": [
+    "d30"
+   ]
+  },
+  "doroteo_f3": {
+   "pr": "Geneviève Fenoll",
+   "s": "F",
+   "nais": "1820",
+   "nl": "Orihuela (Espagne)",
+   "dec": "9 février 1855",
+   "dl": "Oran, Algérie",
+   "age": "35 ans",
+   "fi": "prouve",
+   "note": "Elle meurt rue de Madrid. Les témoins parlent espagnol : un interprète assiste à l'acte.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1855, acte n° 99",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": [
+    "d31"
+   ]
+  },
+  "doroteo_f4": {
+   "pr": "Mateo Fenoll",
+   "s": "M",
+   "nais": "1823",
+   "fi": "prouve",
+   "note": "Journalier, cinquante-trois ans en 1876. Il a donc le même âge que Doroteo : ils sont peut-être jumeaux.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1876, acte n° 294",
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": [
+    "d30"
+   ]
+  },
+  "rosaB": {
+   "pr": "Rosa Bueno",
+   "s": "F",
+   "nais": "vers 1826",
+   "nl": "Torrevieja (Espagne)",
+   "dec": "8 décembre 1896",
+   "dl": "Oran, Algérie",
+   "age": "70 ans",
+   "fi": "prouve",
+   "pere": "rafaelB",
+   "mere": "mariaH",
+   "note": "Née à Torrevieja, un port de sel au sud d'Alicante. Elle a au moins onze enfants à Oran, d'après un arbre Geneanet. Elle meurt rue Lhuillier, au numéro six. Son fils Diego déclare le décès.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1896, acte n° 2042",
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1869, acte n° 5",
+    "Arbre Geneanet odileisa, pour les enfants"
+   ],
+   "documents": [
+    "d18",
+    "d24",
+    "d26"
+   ]
+  },
+  "antonioG": {
+   "pr": "Antonio Gonzalez",
+   "s": "M",
+   "dec": "9 novembre 1874",
+   "dl": "Alumbres, Carthagène (Espagne)",
+   "fi": "prouve",
+   "note": "Mort à Alumbres, près de Carthagène, quand sa fille Isabel avait douze ans.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1882, acte n° 52"
+   ],
+   "documents": [
+    "d18"
+   ]
+  },
+  "josefaA": {
+   "pr": "Josefa Arias",
+   "s": "F",
+   "dec": "7 mars 1869",
+   "dl": "Carthagène (Espagne)",
+   "fi": "prouve",
+   "note": "Morte à Carthagène quand sa fille Isabel avait sept ans.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1882, acte n° 52"
+   ],
+   "documents": [
+    "d18"
+   ]
+  },
+  "rafaelB": {
+   "pr": "Rafaël Bueno",
+   "s": "M",
+   "fi": "prouve",
+   "note": "Nommé dans l'acte de décès de sa fille Rosa, en 1896. Il est alors déjà mort.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1896, acte n° 2042"
+   ],
+   "documents": [
+    "d24"
+   ]
+  },
+  "mariaH": {
+   "pr": "Maria Hernandez",
+   "s": "F",
+   "fi": "prouve",
+   "note": "Nommée dans l'acte de décès de sa fille Rosa, en 1896. Elle est alors déjà morte.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1896, acte n° 2042"
+   ],
+   "documents": [
+    "d24"
+   ]
+  },
+  "joseF": {
+   "pr": "José Manuel Agustin Fenoll Pallol",
+   "s": "M",
+   "nais": "4 mai 1782",
+   "nl": "Orihuela (Espagne)",
+   "dec": "avant février 1855",
+   "fi": "arbre",
+   "pere": "antonioF",
+   "mere": "teresaP",
+   "note": "Baptisé à Orihuela. Il épouse Josefa Soler le 23 mars 1804. En 1849, son fils José Antonio meurt « dans la maison paternelle ». En février 1855, l'acte de sa fille Geneviève le dit déjà mort.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1855, acte n° 99",
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1857, acte n° 719",
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": [
+    "d27",
+    "d31",
+    "d30"
+   ]
+  },
+  "josefaS": {
+   "pr": "Josefa Maria Bruna Soler Delgado",
+   "s": "F",
+   "nais": "6 octobre 1783",
+   "nl": "Orihuela (Espagne)",
+   "dec": "6 octobre 1857",
+   "dl": "Oran, Algérie",
+   "age": "environ 75 ans",
+   "fi": "arbre",
+   "pere": "antonioS",
+   "mere": "manuelaD",
+   "note": "Son acte de décès est retrouvé : morte à l'hôpital d'Oran le 6 octobre 1857, veuve de José Fenoll, née à Orihuela. Il la dit fille d'Antonio Soler et de « Manuela Galindo ». Les registres d'Orihuela, cités par un arbre Geneanet, donnent Antonio Soler et Maria Manuela Delgado. Le père et le prénom de la mère concordent, pas son nom. Deux employés de l'hôpital ont fait la déclaration : ils ont pu se tromper.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, décès 1857, acte n° 719",
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": [
+    "d27",
+    "d31",
+    "d30"
+   ]
+  },
+  "antonioF": {
+   "pr": "Antonio Fenoll Torres",
+   "s": "M",
+   "nais": "entre 1737 et 1762",
+   "nl": "Elche (Espagne)",
+   "fi": "arbre",
+   "pere": "franciscoF",
+   "mere": "isabelT",
+   "note": "Confiseur, d'après l'arbre.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "teresaP": {
+   "pr": "Teresa Pallol Gilabert",
+   "s": "F",
+   "nais": "entre 1737 et 1762",
+   "nl": "Orihuela (Espagne)",
+   "fi": "arbre",
+   "pere": "franciscoP",
+   "mere": "rosaG",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "franciscoF": {
+   "pr": "Francisco Fenoll Muñoz",
+   "s": "M",
+   "nais": "vers 1700",
+   "nl": "Elche (Espagne)",
+   "fi": "arbre",
+   "pere": "estevanF",
+   "mere": "josefaM",
+   "note": "Il épouse Isabel Torres à Elche le 6 mars 1723.",
+   "sources": [
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": []
+  },
+  "isabelT": {
+   "pr": "Isabel Torres Pomares",
+   "s": "F",
+   "nais": "vers 1700",
+   "nl": "Elche (Espagne)",
+   "fi": "arbre",
+   "pere": "pedroT",
+   "mere": "gertrudis",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": []
+  },
+  "franciscoP": {
+   "pr": "Francisco Pallol",
+   "s": "M",
+   "nais": "vers 1715",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "rosaG": {
+   "pr": "Rosa Gilabert",
+   "s": "F",
+   "nais": "vers 1715",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "estevanF": {
+   "pr": "Estevan Fenoll",
+   "s": "M",
+   "nais": "vers 1670",
+   "fi": "arbre",
+   "note": "Avec Josefa Muñoz, le plus ancien ancêtre connu de tout l'arbre. Connu par un arbre Geneanet seulement.",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "josefaM": {
+   "pr": "Josefa Muñoz",
+   "s": "F",
+   "nais": "vers 1670",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "pedroT": {
+   "pr": "Pedro Torres",
+   "s": "M",
+   "nais": "vers 1670",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "gertrudis": {
+   "pr": "Gertrudis Pomares",
+   "s": "F",
+   "nais": "vers 1670",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "antonioS": {
+   "pr": "José Antonio Mariano Soler Andrada",
+   "s": "M",
+   "nais": "5 juillet 1761",
+   "nl": "Orihuela (Espagne)",
+   "fi": "arbre",
+   "pere": "josefSo",
+   "mere": "mariaA",
+   "note": "Il épouse Maria Manuela Delgado à Orihuela le 27 février 1782.",
+   "sources": [
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": [
+    "d27"
+   ]
+  },
+  "manuelaD": {
+   "pr": "Maria Manuela Alfonsa Serafina Josefa Delgado Frias",
+   "s": "F",
+   "nais": "11 février 1767",
+   "nl": "Orihuela (Espagne)",
+   "fi": "arbre",
+   "pere": "juanD",
+   "mere": "juanaF",
+   "note": "D'après ces dates, elle se marie à quinze ans. L'acte de décès de sa fille l'appelle « Manuela Galindo ».",
+   "sources": [
+    "Arbre Geneanet odileisa, d'après les registres du diocèse d'Orihuela-Alicante"
+   ],
+   "documents": [
+    "d27"
+   ]
+  },
+  "josefSo": {
+   "pr": "Josef Soler Contrar",
+   "s": "M",
+   "nais": "entre 1718 et 1728",
+   "fi": "arbre",
+   "pere": "joaquinS",
+   "mere": "ginesa",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "mariaA": {
+   "pr": "Maria Andrada Hernandez",
+   "s": "F",
+   "nais": "entre 1718 et 1728",
+   "fi": "arbre",
+   "pere": "franciscoA",
+   "mere": "benita",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "juanD": {
+   "pr": "Juan Delgado",
+   "s": "M",
+   "nais": "entre 1737 et 1747",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "juanaF": {
+   "pr": "Juana Frias",
+   "s": "F",
+   "nais": "entre 1737 et 1747",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "joaquinS": {
+   "pr": "Joaquin Soler",
+   "s": "M",
+   "nais": "entre 1670 et 1695",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "ginesa": {
+   "pr": "Ginesa Contrar",
+   "s": "F",
+   "nais": "entre 1670 et 1695",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "franciscoA": {
+   "pr": "Francisco Andrada",
+   "s": "M",
+   "nais": "entre 1670 et 1695",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "benita": {
+   "pr": "Benita Hernandez",
+   "s": "F",
+   "nais": "entre 1670 et 1695",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet odileisa"
+   ],
+   "documents": []
+  },
+  "michelK": {
+   "pr": "Michel Karydès",
+   "s": "M",
+   "dec": "avant mai 1927",
+   "fi": "prouve",
+   "note": "Père de Constantin, et de Nicolas. Son petit-fils Michel porte son prénom, comme le veut la coutume grecque. Il est mort avant 1927, « ainsi qu'il résulte d'un acte de notoriété » : personne n'avait donc d'acte de décès à présenter.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026"
+   ],
+   "documents": [
+    "d32"
+   ]
+  },
+  "anastasie": {
+   "pr": "Anastasie Abadji",
+   "s": "F",
+   "dec": "avant mai 1927",
+   "fi": "prouve",
+   "note": "Mère de Constantin, et de Nicolas. Son nom vient du turc : l'abadji fabrique ou vend de l'aba, un gros drap de laine. Elle est morte avant 1927.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026"
+   ],
+   "documents": [
+    "d32"
+   ]
+  },
+  "nicolasC": {
+   "pr": "Nicolas Caranicolas",
+   "s": "M",
+   "dec": "avant mai 1927",
+   "fi": "prouve",
+   "note": "Père d'Hélène, mort avant le mariage de 1927. Son nom veut dire « Nicolas le Noir » : kara, noir en turc, et Nicolas. Son petit-fils Nicolas, né en 1931, porte son prénom.",
+   "sources": [
+    "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026"
+   ],
+   "documents": [
+    "d32"
+   ]
+  },
+  "vicedo": {
+   "s": "F",
+   "nais": "1888",
+   "dec": "1957",
+   "fi": "arbre",
+   "note": "Elle épouse Claudio à Oran le 24 juillet 1907.",
+   "sources": [
+    "Arbres Geneanet crismarc34 et nboisseron"
+   ],
+   "documents": []
+  },
+  "louisRua": {
+   "s": "M",
+   "nais": "1908",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet crismarc34"
+   ],
+   "documents": []
+  },
+  "rosetteRua": {
+   "s": "F",
+   "nais": "1917",
+   "dec": "2011",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet nboisseron"
+   ],
+   "documents": []
+  },
+  "trinite": {
+   "s": "F",
+   "nais": "21 avril 1910",
+   "nl": "Oran, Algérie",
+   "dec": "2 mai 2008",
+   "dl": "Alès (30)",
+   "age": "98 ans",
+   "fi": "hyp",
+   "note": "Rien ne prouve encore sa filiation. Ses prénoms seraient ceux de sa mère, Pascuala Trinidad, et de sa grand-mère, Agustina Rosano. Elle pourrait aussi être une fille de Miguel et d'Anna, donc la sœur de Grégoire. Son acte de naissance, à Oran en 1910, le dira.",
+   "sources": [
+    "INSEE, fichier des décès 2008, Alès, acte n° 328"
+   ],
+   "documents": []
+  },
+  "seba": {
+   "s": "F",
+   "nais": "1 février 1850",
+   "nl": "Oran, Algérie",
+   "fi": "prouve",
+   "note": "Couturière, née à Oran le 1er février 1850. Son père, Manuel Seba, est mort trois mois avant sa naissance. Sa mère, Francisca Gomez, assiste au mariage.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1869, acte n° 5"
+   ],
+   "documents": [
+    "d26"
+   ]
+  },
+  "mira": {
+   "s": "M",
+   "nais": "1853",
+   "nl": "Madrid (Espagne)",
+   "fi": "prouve",
+   "note": "Maçon, né à Madrid.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1878, Mira et Rosano"
+   ],
+   "documents": [
+    "d29"
+   ]
+  },
+  "martinez": {
+   "s": "M",
+   "nais": "15 janvier 1861",
+   "nl": "Zarra (Espagne)",
+   "fi": "prouve",
+   "note": "Journalier, né à Zarra comme sa femme, et de dix ans plus jeune.",
+   "sources": [
+    "Archives nationales d'outre-mer, état civil d'Oran, mariages 1888, Martinez et Rosano"
+   ],
+   "documents": [
+    "d28"
+   ]
+  },
+  "beltran": {
+   "s": "F",
+   "nais": "1883",
+   "dec": "1962",
+   "fi": "arbre",
+   "note": "Mère de huit enfants connus.",
+   "sources": [
+    "Arbres Geneanet"
+   ],
+   "documents": []
+  },
+  "col_JeanClaudeKary": {
+   "s": "M",
+   "nais": "25 mai 1946",
+   "nl": "Marseille (13)",
+   "dec": "17 novembre 1996",
+   "dl": "Mimet (13)",
+   "age": "50 ans",
+   "fi": "averifier",
+   "note": "Né(e) à Marseille avec le même nom, assez rare. Rien ne prouve encore un lien de parenté : le fichier des décès n'indique pas la filiation.",
+   "sources": [
+    "INSEE, fichier des décès 1996, Mimet, acte n° 00143"
+   ],
+   "documents": []
+  },
+  "pis_DenysCaranicol": {
+   "s": "M",
+   "nais": "vers 1889",
+   "nl": "Grèce",
+   "dec": "17 août 1917",
+   "dl": "Marseille, rue Saint-Jaume",
+   "age": "28 ans",
+   "fi": "averifier",
+   "note": "Marin. Lieu de naissance difficile à lire (« Speyros », peut-être Spetses). Ses parents ne sont pas nommés.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1917, acte n° 770 (1 E 2365099)"
+   ],
+   "documents": [
+    "d11"
+   ]
+  },
+  "pis_HélèneCaridis": {
+   "s": "F",
+   "nais": "vers 1881",
+   "nl": "Constantinople",
+   "dec": "4 décembre 1930",
+   "dl": "Marseille",
+   "age": "49 ans",
+   "fi": "averifier",
+   "note": "Fille de Simo Caridis et d'Estelianoula. Célibataire, domiciliée à Château-Gombert.",
+   "sources": [
+    "Archives municipales de Marseille, décès 1930, acte n° 962 (1 E 2769323)"
+   ],
+   "documents": [
+    "d12"
+   ]
+  }
+ },
+ "documents": [
+  {
+   "id": "d07",
+   "titre": "L'acte n° 60",
+   "date": "22 novembre 1915",
+   "lieu": "Mèze",
+   "source": "Archives départementales de l'Hérault · Naissances de Mèze · 3 E 162/32, vue 11",
+   "personnes": [
+    "ampere",
+    "jacques",
+    "josephine"
+   ],
+   "reperes": [
+    "22 novembre 1915, six heures du soir",
+    "Née 28, rue Gambetta",
+    "Amparo, le prénom espagnol d'Ampère",
+    "Le père : Jaime Boix, 28 ans, terrassier",
+    "Originaire d'Albocàsser, en Espagne",
+    "La mère : Josépha Segarra, 25 ans",
+    "Le père « ne le sachant » : il ne sait pas signer"
+   ]
+  },
+  {
+   "id": "d08",
+   "titre": "La mention en marge",
+   "date": "25 avril 1936",
+   "lieu": "Plaissan",
+   "source": "Archives départementales de l'Hérault · en marge de l'acte n° 60, Mèze",
+   "personnes": [
+    "ampere",
+    "joachin"
+   ],
+   "reperes": [
+    "Amparo Boix, acte n° 60",
+    "Mariée à Plaissan",
+    "Le 25 avril 1936",
+    "Avec Joaquin Pla",
+    "Mention portée le 15 mai 1936"
+   ]
+  },
+  {
+   "id": "d05",
+   "titre": "Le jardinier de Scafati",
+   "date": "27 novembre 1949",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1949, acte n° 766",
+   "personnes": [
+    "antonio",
+    "francesco",
+    "antonietta",
+    "antoinette"
+   ],
+   "reperes": [
+    "27 novembre 1949, à dix heures",
+    "Antonio Lagana, chez lui, boulevard Massenet",
+    "Né à Scafati, en Italie",
+    "Le 8 juin 1896, jardinier",
+    "Fils de Francesco Lagana et Antonietta Femiani",
+    "Époux de Marie Antoinette Sourd",
+    "Déclaré par Ernest Lagana, maître pompier"
+   ]
+  },
+  {
+   "id": "d01",
+   "titre": "Karydès et Caramicolas",
+   "date": "1927",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · 4 E 279, table annuelle des mariages 1927",
+   "personnes": [
+    "constantin",
+    "helene"
+   ],
+   "reperes": [
+    "Karydès Constantin",
+    "Et Hélène Caramicolas",
+    "L'acte n° 57"
+   ]
+  },
+  {
+   "id": "d02",
+   "titre": "La ligne n° 57",
+   "date": "31 mai 1927",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · 3 E 149, table décennale 1923-1932, vue 31",
+   "personnes": [
+    "constantin",
+    "helene"
+   ],
+   "reperes": [
+    "« Kaydès » Constantin, sans le r",
+    "Hélène Caramicolas",
+    "Registre 7, 31 mai"
+   ]
+  },
+  {
+   "id": "d04",
+   "titre": "Louise, sept ans",
+   "date": "1936",
+   "lieu": "Marseille",
+   "source": "FranceArchives · recensement de Marseille, 1936",
+   "personnes": [
+    "louise",
+    "antonio"
+   ],
+   "reperes": [
+    "Née en 1928",
+    "« Marvalle » : Marseille mal lu par la machine",
+    "Fille du chef de ménage"
+   ]
+  },
+  {
+   "id": "d06",
+   "titre": "Le chef de ménage",
+   "date": "1936",
+   "lieu": "Marseille",
+   "source": "FranceArchives · recensement de Marseille, 1936",
+   "personnes": [
+    "antonio",
+    "louise"
+   ],
+   "reperes": [
+    "« Lagano, Antoine »",
+    "« Cafadi, Etalie » : Scafati, en Italie",
+    "Jardinier, comme dans son acte de décès"
+   ]
+  },
+  {
+   "id": "d09",
+   "titre": "Le petit Henri",
+   "date": "27 octobre 1938",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1938, acte n° 665 · 1 E 2981000",
+   "personnes": [
+    "constantin_c0",
+    "constantin_f0"
+   ],
+   "reperes": [
+    "27 octobre 1938, chez ses père et mère",
+    "À Saint-Joseph, impasse Étienne-Solare",
+    "Henri Karydes, né le 7 mai 1934",
+    "Fils de Nicolas Karydes, employé",
+    "Et de Raffaela Perra",
+    "La signature du père"
+   ]
+  },
+  {
+   "id": "d11",
+   "titre": "Le marin grec",
+   "date": "17 août 1917",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1917, acte n° 770 · 1 E 2365099",
+   "personnes": [
+    "pis_DenysCaranicol"
+   ],
+   "reperes": [
+    "17 août 1917",
+    "Denys Caranicolas, né à « Speyros »",
+    "Vingt-huit ans, marin",
+    "Fils de… rien : ses parents ne sont pas nommés",
+    "Mort chez lui, rue Saint-Jaume"
+   ]
+  },
+  {
+   "id": "d12",
+   "titre": "Née à Constantinople",
+   "date": "4 décembre 1930",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1930, acte n° 962 · 1 E 2769323",
+   "personnes": [
+    "pis_HélèneCaridis"
+   ],
+   "reperes": [
+    "4 décembre 1930",
+    "Hélène Caridis, née à Constantinople",
+    "49 ans, sans profession",
+    "Fille de Simo Caridis et Estelianoula",
+    "Domiciliée à Château-Gombert"
+   ]
+  },
+  {
+   "id": "d13",
+   "titre": "Giorgia, cinq mois",
+   "date": "12 octobre 1917",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1917, acte n° 496 · 1 E 2366818",
+   "personnes": [],
+   "reperes": [
+    "12 octobre 1917",
+    "Giorgia Karidis",
+    "Née à Roche-la-Molière, dans la Loire",
+    "Fille d'Ilias Karidis et de Maria Nicolaou"
+   ]
+  },
+  {
+   "id": "d14",
+   "titre": "L'acte n° 3471",
+   "date": "15 décembre 1913",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, naissances 1913, vue 927",
+   "personnes": [
+    "gregoire",
+    "miguel",
+    "anna",
+    "dolores"
+   ],
+   "reperes": [
+    "Rua, Grégoire",
+    "Son père : Miguel Rua, 27 ans, charretier",
+    "Au faubourg Saint-Eugène, rue de Sidi Chami",
+    "Né le 14 décembre à quatorze heures",
+    "Sa mère : Anna Fenoll, 27 ans",
+    "Marié à Oran le 7 novembre 1935",
+    "Avec Dolorès Garcia"
+   ]
+  },
+  {
+   "id": "d15",
+   "titre": "De la Galice à Oran",
+   "date": "1 août 1888",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1888",
+   "personnes": [
+    "claudio",
+    "agustina",
+    "joseR",
+    "dominga",
+    "franciscoR",
+    "manuela"
+   ],
+   "reperes": [
+    "Le 1er août 1888, à trois heures et demie",
+    "Claudio Rua, journalier, 33 ans",
+    "Né à Cualedro (Espagne) le 1er juin 1855",
+    "Fils de José Rua, journalier à Cualedro",
+    "Et de Dominga de Castro, morte en 1878",
+    "Agustina Rosano, 37 ans, née à Zarra",
+    "Fille de Francisco Rosano",
+    "Et de Manuela Serafina Serrano"
+   ]
+  },
+  {
+   "id": "d16",
+   "titre": "Deux fils reconnus",
+   "date": "1 août 1888",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1888, suite de l'acte",
+   "personnes": [
+    "claudio",
+    "agustina",
+    "miguel",
+    "miguel_f2"
+   ],
+   "reperes": [
+    "« Reconnaître et légitimer deux enfants »",
+    "Claudio, né le 23 août 1884",
+    "Miguel, né le 26 septembre 1886"
+   ]
+  },
+  {
+   "id": "d17",
+   "titre": "Mihel et Anna",
+   "date": "2 septembre 1908",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1908, acte n° 525, vue 540",
+   "personnes": [
+    "miguel",
+    "anna",
+    "claudio",
+    "agustina",
+    "victorino",
+    "isabel"
+   ],
+   "reperes": [
+    "2 septembre 1908, à quatre heures du soir",
+    "Miguel Rua, charretier, né à Oran",
+    "Claudio Rua, présent, consent au mariage",
+    "Agustina Rosano, morte le 9 novembre 1906",
+    "Anna Fenoll, née à Sidi Bel Abbès",
+    "Fille de Victorino Fenoll et Isabel Trinidad Gonzalez",
+    "Le 26 juillet 1886, ajouté en marge",
+    "Signé : Mihel Rua",
+    "Signé : Anna Fenoll",
+    "Signé : Claudio Rua, le père"
+   ]
+  },
+  {
+   "id": "d18",
+   "titre": "L'orpheline de Carthagène",
+   "date": "25 février 1882",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1882, acte n° 52",
+   "personnes": [
+    "victorino",
+    "isabel",
+    "doroteo",
+    "rosaB",
+    "antonioG",
+    "josefaA"
+   ],
+   "reperes": [
+    "25 février 1882",
+    "Victorino Fenoll, né à Oran le 25 avril 1847",
+    "Fils de Doroteo Fenoll et Rosa Bueno",
+    "Isabel Trinidad Gonzalez, 20 ans",
+    "Née à Carthagène le 19 novembre 1861",
+    "Fille d'Antonio Gonzalez et de Josefa Arias",
+    "Assistée de son tuteur, Gregorio Cervantès"
+   ]
+  },
+  {
+   "id": "d19",
+   "titre": "Le foyer de 1931",
+   "date": "1931",
+   "lieu": "Marseille",
+   "source": "FranceArchives · recensement de Marseille 1931, transcription automatique",
+   "personnes": [
+    "constantin",
+    "helene",
+    "michel",
+    "michel_f0",
+    "constantin_f0",
+    "penelope"
+   ],
+   "reperes": [
+    "« Caridès », et non Karydès",
+    "Tonnelier",
+    "Dans une brasserie de Marseille",
+    "Hélène, son épouse",
+    "Nicolas, son frère",
+    "Nicolas et Michel, ses fils",
+    "Sa belle-mère : Pénélope Caranicolas ?"
+   ]
+  },
+  {
+   "id": "d20",
+   "titre": "Le premier Gregorio",
+   "date": "9 juillet 1891",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1891, acte n° 1359",
+   "personnes": [
+    "miguel_f4",
+    "claudio",
+    "agustina"
+   ],
+   "reperes": [
+    "Rua, Gregorio",
+    "Mort hier, 8 juillet, à trois heures du soir",
+    "Âgé de treize mois, né à Oran",
+    "Fils du premier comparant et d'Agustina Rosano",
+    "La signature de Claudio, son père"
+   ]
+  },
+  {
+   "id": "d21",
+   "titre": "Né le même jour",
+   "date": "3 novembre 1882",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, naissances 1882, acte n° 1728",
+   "personnes": [
+    "miguel_f1",
+    "claudio",
+    "agustina"
+   ],
+   "reperes": [
+    "Rua, Agustin",
+    "Claudio Rua, né à Cualedro",
+    "Né hier, 2 novembre, à quatre heures du soir",
+    "Agustina Rosano, sa mère",
+    "Agustin",
+    "La signature de Claudio Rua"
+   ]
+  },
+  {
+   "id": "d22",
+   "titre": "Francisco, vingt-deux mois",
+   "date": "3 novembre 1882",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1882, acte n° 2060",
+   "personnes": [
+    "miguel_f0",
+    "claudio",
+    "agustina"
+   ],
+   "reperes": [
+    "Rua, Francisco",
+    "Mort hier, 2 novembre, à six heures du matin",
+    "Âgé de vingt-deux mois",
+    "Fils de Claudio et d'Agustina Rosano",
+    "Son père signe"
+   ]
+  },
+  {
+   "id": "d23",
+   "titre": "Doroteo, fils d'Orihuela",
+   "date": "29 janvier 1898",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1898, acte n° 157",
+   "personnes": [
+    "doroteo",
+    "victorino"
+   ],
+   "reperes": [
+    "Doroteo Fenoll",
+    "né à Orihuela",
+    "déclaré par son fils Victor",
+    "sa signature"
+   ]
+  },
+  {
+   "id": "d24",
+   "titre": "Rosa de Torrevieja",
+   "date": "8 décembre 1896",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1896, acte n° 2042",
+   "personnes": [
+    "rosaB",
+    "rafaelB",
+    "mariaH",
+    "victorino_f1",
+    "doroteo"
+   ],
+   "reperes": [
+    "Rosa Bueno, épouse de Doroteo Fenoll",
+    "ses parents, Rafaël et Maria Hernandez",
+    "déclaré par son fils Diego"
+   ]
+  },
+  {
+   "id": "d25",
+   "titre": "Route d'Oran, à Sidi Bel Abbès",
+   "date": "28 juillet 1886",
+   "lieu": "Sidi Bel Abbès",
+   "source": "Archives nationales d'outre-mer · Sidi Bel Abbès, naissances 1886, acte n° 495",
+   "personnes": [
+    "anna",
+    "victorino",
+    "isabel",
+    "miguel"
+   ],
+   "reperes": [
+    "son père, Victorino Fenoll",
+    "sa mère, Isabel Trinidad Gonzalez",
+    "le mariage avec Miguel Rua"
+   ]
+  },
+  {
+   "id": "d26",
+   "titre": "Diego, né à Oran en 1844",
+   "date": "9 janvier 1869",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1869, acte n° 5",
+   "personnes": [
+    "victorino_f1",
+    "seba",
+    "doroteo",
+    "rosaB"
+   ],
+   "reperes": [
+    "fils de Doroteo Fenoll et de Rosa Bueno",
+    "Maria Candelaria Seba"
+   ]
+  },
+  {
+   "id": "d27",
+   "titre": "La veuve de José Fenoll",
+   "date": "6 octobre 1857",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1857, acte n° 719",
+   "personnes": [
+    "josefaS",
+    "joseF",
+    "antonioS",
+    "manuelaD"
+   ],
+   "reperes": [
+    "Josefa Soler, née à Orihuela",
+    "ses parents, Antonio Soler et Manuela Galindo",
+    "veuve de José Fenoll"
+   ]
+  },
+  {
+   "id": "d28",
+   "titre": "Marcelina, la jumelle ?",
+   "date": "20 juin 1888",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1888, Martinez et Rosano",
+   "personnes": [
+    "agustina_f0",
+    "martinez",
+    "franciscoR",
+    "manuela"
+   ],
+   "reperes": [
+    "Marcelina Rosano",
+    "née à Zarra",
+    "ses parents"
+   ]
+  },
+  {
+   "id": "d29",
+   "titre": "Le maçon de Madrid",
+   "date": "31 octobre 1878",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, mariages 1878, Mira et Rosano",
+   "personnes": [
+    "agustina_f1",
+    "mira",
+    "franciscoR",
+    "manuela"
+   ],
+   "reperes": [
+    "Ramon Pascual Mira",
+    "Francisca Trinidad Rosano",
+    "ses parents"
+   ]
+  },
+  {
+   "id": "d30",
+   "titre": "Deux frères pour une sœur",
+   "date": "20 février 1876",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1876, acte n° 294",
+   "personnes": [
+    "doroteo_f1",
+    "doroteo_f2",
+    "doroteo_f4",
+    "joseF",
+    "josefaS"
+   ],
+   "reperes": [
+    "Mateo et Vicente, « tous deux frères »",
+    "Josefa Fenoll, née à Orihuela",
+    "Fille de José et de Josefa Soler",
+    "Vicente signe"
+   ]
+  },
+  {
+   "id": "d31",
+   "titre": "Geneviève, rue de Madrid",
+   "date": "10 février 1855",
+   "lieu": "Oran",
+   "source": "Archives nationales d'outre-mer · Oran, décès 1855, acte n° 99",
+   "personnes": [
+    "doroteo_f3",
+    "joseF",
+    "josefaS"
+   ],
+   "reperes": [
+    "Geneviève Fenoll",
+    "35 ans, née à Orihuela",
+    "Fille de feu José et de Josefa Soler",
+    "L'interprète signe"
+   ]
+  },
+  {
+   "id": "d32",
+   "titre": "Karydès et Caranicolas",
+   "date": "31 mai 1927",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · mariages 1927, copie intégrale délivrée le 29 décembre 2026",
+   "personnes": [
+    "constantin",
+    "helene",
+    "michelK",
+    "anastasie",
+    "nicolasC",
+    "penelope"
+   ],
+   "reperes": [
+    "Constantin, né à « Chatilare » le 26 mars 1907",
+    "Fils de Michel Karydès et d'Anastasie Abadji, morts tous les deux",
+    "Hélène, née à Smyrne le 13 janvier 1909",
+    "Fille de feu Nicolas Caranicolas et de Pénélope Routhouna",
+    "Un interprète, Straty Axarlis, sert de témoin",
+    "Hélène signe en grec",
+    "Une signature : « Tchakuroglou » ?",
+    "Pénélope signe en grec"
+   ]
+  },
+  {
+   "id": "d33",
+   "titre": "L'acte n° 468",
+   "date": "26 octobre 1927",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · naissances 1927, acte n° 468, copie intégrale délivrée le 29 décembre 2026",
+   "personnes": [
+    "michel",
+    "constantin",
+    "helene",
+    "louise"
+   ],
+   "reperes": [
+    "Karydes, acte n° 468",
+    "Michel, né à dix-sept heures",
+    "Fils de Constantin, ouvrier, né à « Chathilarari »",
+    "Et d'Hélène, née à Smyrne",
+    "Rue Étienne-Dolet, à Sainte-Marthe",
+    "Marié à Louise Henriette Lagana le 22 février 1947",
+    "Décédé à Vitrolles le 3 juillet 2016"
+   ]
+  }
+ ]
+}
