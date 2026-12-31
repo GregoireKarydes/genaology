@@ -251,43 +251,84 @@
    "fi": "prouve",
    "pere": "francesco",
    "mere": "antonietta",
-   "note": "Jardinier. Au recensement de 1936, Louise Lagana, née en 1928, vit chez son père Antoine, jardinier né en Italie, et sa mère Antoinette. Métier, pays et prénom de l'épouse correspondent à l'acte de décès d'Antonio. La transcription automatique du recensement contient des erreurs : elle lit « Cafadi » pour Scafati et 1876 pour 1896.",
+   "note": "Jardinier. Au recensement de 1936, Louise Lagana, née en 1928, vit chez son père Antoine, jardinier né en Italie, et sa mère Antoinette. Métier, pays et prénom de l'épouse correspondent à l'acte de décès d'Antonio. La transcription automatique du recensement contient des erreurs : elle lit « Cafadi » pour Scafati et 1876 pour 1896. Il épouse Marie Antoinette Sourd à Marseille le 27 octobre 1934.",
    "sources": [
     "Archives municipales de Marseille, décès 1949, acte n° 766",
     "Recensement de 1936, Marseille, page 9539-2, ligne 30 (FranceArchives, projet SocFace)",
-    "Recensement de 1931, Marseille, page 17118 : Antoine Lagana, né en 1896 à « Scafetti », manœuvre"
+    "Recensement de 1931, Marseille, page 17118 : Antoine Lagana, né en 1896 à « Scafetti », manœuvre",
+    "Archives départementales du Var, Hyères, naissances 1894, acte n° 19 (7 E 73/78, vue 10), mention marginale"
    ],
    "documents": [
     "d05",
     "d06",
-    "d04"
+    "d04",
+    "d39"
+   ]
+  },
+  "antonio_f0": {
+   "pr": "Ernest Marie Lagana",
+   "s": "M",
+   "nais": "1er janvier 1908",
+   "nl": "Marseille, boulevard Velten",
+   "dec": "3 octobre 1981",
+   "dl": "Marseille",
+   "age": "73 ans",
+   "fi": "hyp",
+   "note": "Marin-pompier à Marseille. C'est lui qui déclare la mort d'Antonio en 1949. Son père, Francesco Lagana, journalier de trente-sept ans, est né à Torre Annunziata, à moins de dix kilomètres de Scafati, où Antonio est né en 1896. Sa mère est Anna Cunza, écrite aussi Marianna Acunzo. Antonio et lui ont donc très probablement le même père et deux mères différentes. Aucun acte ne le dit encore.",
+   "sources": [
+    "Archives municipales de Marseille, naissances 1908, acte n° 16 (Ernest Marie Lagana)",
+    "Archives municipales de Marseille, naissances 1904, acte n° 765, et décès 1904, acte n° 619 : deux autres enfants du même couple",
+    "Archives municipales de Marseille, décès 1949, acte n° 766"
+   ],
+   "documents": [
+    "d44"
    ]
   },
   "antoinette": {
    "s": "F",
-   "nais": "vers 1894",
-   "nl": "Hyères (83), à vérifier",
+   "nais": "23 janvier 1894",
+   "nl": "Hyères (Var)",
    "fi": "prouve",
-   "note": "Épouse d'Antonio Lagana et mère de Louise. Le recensement de 1936 la dit née en 1894 à Hyères ; son nom y est mal transcrit (« Magena »). Son nom, Sourd, vient des actes de décès de son mari et de son fils Louis.",
+   "pere": "alexandreS",
+   "mere": "bertrande",
+   "note": "Née à Hyères le 23 janvier 1894, à quatre heures et demie, au 1, rue de l'Est. Ils se marient un mois plus tard et la reconnaissent ce jour-là. Elle épouse Antonio Lagana à Marseille le 27 octobre 1934, après la naissance de leurs enfants Louis et Louise.",
    "sources": [
+    "Archives départementales du Var, Hyères, naissances 1894, acte n° 19 (7 E 73/78, vue 10)",
     "Archives municipales de Marseille, décès 1949, acte n° 766 ; décès 1939, acte n° 489",
     "Recensement de 1936, Marseille, page 9540-1, ligne 1 (FranceArchives)"
    ],
    "documents": [
-    "d05"
+    "d05",
+    "d39"
+   ]
+  },
+  "antoinette_f0": {
+   "pr": "Louise Françoise Sourd",
+   "s": "F",
+   "nais": "9 février 1892",
+   "nl": "Hyères (Var)",
+   "fi": "prouve",
+   "note": "Sœur aînée d'Antoinette. Elle naît elle aussi à Hyères avant le mariage de leurs parents, qui la reconnaissent en 1894.",
+   "sources": [
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)"
+   ],
+   "documents": [
+    "d40"
    ]
   },
   "francesco": {
    "s": "M",
    "fi": "prouve",
-   "note": "Père d'Antonio, nommé dans son acte de décès. Son nom vient du grec lakanas, « jardinier ».",
+   "note": "Père d'Antonio, nommé dans son acte de décès. Son nom vient du grec lakanas, « jardinier ». Un Francesco Lagana, né vers 1870 à Torre Annunziata, à moins de dix kilomètres de Scafati, est journalier à Marseille dès 1903 et y a plusieurs enfants avec Anna Cunza, dont Ernest. C'est très probablement lui, remarié. Il ne savait pas signer.",
    "sources": [
     "Archives municipales de Marseille, décès 1949, acte n° 766",
     "Portale Antenati, Archives d'État de Salerne, mariages de Scafati 1885-1890, 1893 et index 1896",
-    "Geneanet et Cognomix : origine du nom Laganà"
+    "Geneanet et Cognomix : origine du nom Laganà",
+    "Archives municipales de Marseille, naissances 1904, acte n° 765, et 1908, acte n° 16"
    ],
    "documents": [
-    "d05"
+    "d05",
+    "d44"
    ]
   },
   "antonietta": {
@@ -1916,6 +1957,712 @@
     "d32"
    ]
   },
+  "alexandreS": {
+   "pr": "Alexandre Sourd (ou Sourt)",
+   "s": "M",
+   "nais": "6 décembre 1860",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "4 juin 1917",
+   "dl": "Marseille, sans doute rue des Hugolins",
+   "age": "56 ans",
+   "fi": "prouve",
+   "pere": "jbjustin",
+   "mere": "louiseU",
+   "note": "Marchand ambulant. Il naît à Milhas, un village des Pyrénées, le 6 décembre 1860. En 1892, il vit à Hyères avec Bertrande. Il l'épouse le 27 février 1894. Il meurt chez lui à Marseille le 4 juin 1917, veuf. Son nom est écrit tantôt Sourd, tantôt Sourt.",
+   "sources": [
+    "Archives départementales du Var, Hyères, naissances 1894, acte n° 19 (7 E 73/78, vue 10)",
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)",
+    "Archives départementales de la Haute-Garonne, Milhas, naissances 1860, acte n° 84 (4 E 4339, vue 107)"
+   ],
+   "documents": [
+    "d39",
+    "d40",
+    "d42",
+    "d45"
+   ]
+  },
+  "alexandreS_f0": {
+   "pr": "Alexandre Sourd",
+   "s": "M",
+   "nais": "1853",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1853",
+   "fi": "arbre",
+   "note": "Premier enfant du couple à recevoir ce prénom. Mort la même année.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f1": {
+   "pr": "Jean Guilhaume Sourd",
+   "s": "M",
+   "nais": "1854",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1860",
+   "fi": "arbre",
+   "note": "Il porte le prénom de son grand-père. Mort à six ans environ.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f2": {
+   "pr": "Alexandre Sourt",
+   "s": "M",
+   "nais": "1857",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1859",
+   "fi": "arbre",
+   "note": "Mort à deux ans environ.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f3": {
+   "pr": "Jean Bertrand Sourt",
+   "s": "M",
+   "nais": "1859",
+   "nl": "Milhas (Haute-Garonne)",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f4": {
+   "pr": "Jean Marie Sourd",
+   "s": "M",
+   "nais": "1862",
+   "nl": "Milhas (Haute-Garonne)",
+   "fi": "arbre",
+   "note": "",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f5": {
+   "pr": "Caroline Sourd",
+   "s": "F",
+   "nais": "1864",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1898",
+   "fi": "arbre",
+   "note": "Le relevé des mariages de Milhas la donne mariée le 5 août 1887.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "alexandreS_f6": {
+   "pr": "Jeanne Sourt",
+   "s": "F",
+   "nais": "1867",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1867",
+   "fi": "arbre",
+   "note": "Dernière de la fratrie. Morte la même année.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "bertrande": {
+   "pr": "Bertrande Catherine Maupomé",
+   "s": "F",
+   "nais": "26 novembre 1854",
+   "nl": "Guran (Haute-Garonne)",
+   "dec": "avant juin 1917",
+   "fi": "prouve",
+   "pere": "baptisteM",
+   "mere": "jeanneD",
+   "note": "Marchande ambulante. Fille d'un meunier de Guran, dans la vallée de la Garonne pyrénéenne. Le jour des noces, elle déclare ne pas savoir signer. Elle est morte avant juin 1917.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Guran, naissances 1854, acte n° 12 (2 E IM 5893, vue 69)",
+    "Archives départementales du Var, Hyères, naissances 1894, acte n° 19 (7 E 73/78, vue 10)",
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)"
+   ],
+   "documents": [
+    "d39",
+    "d40",
+    "d43",
+    "d45"
+   ]
+  },
+  "baptisteM": {
+   "pr": "Baptiste Maupomé",
+   "s": "M",
+   "nais": "vers 1804",
+   "dec": "avant 1894",
+   "fi": "prouve",
+   "note": "Meunier à Guran. Il a cinquante ans à la naissance de Bertrande, en 1854 : il est donc né vers 1804. Mort avant 1894.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Guran, naissances 1854, acte n° 12 (2 E IM 5893, vue 69)",
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)"
+   ],
+   "documents": [
+    "d40",
+    "d43"
+   ]
+  },
+  "jeanneD": {
+   "pr": "Jeanne Davan",
+   "s": "F",
+   "nais": "vers 1810",
+   "dec": "avant 1894",
+   "fi": "prouve",
+   "note": "Ménagère à Guran. Elle a quarante-quatre ans à la naissance de Bertrande. Son nom peut aussi se lire Lavan. Morte avant 1894.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Guran, naissances 1854, acte n° 12 (2 E IM 5893, vue 69)",
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)"
+   ],
+   "documents": [
+    "d40",
+    "d43"
+   ]
+  },
+  "jbjustin": {
+   "pr": "Jean Bertrand Justin Sourd",
+   "s": "M",
+   "nais": "13 avril 1820",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "24 juin 1883",
+   "dl": "Milhas",
+   "age": "63 ans",
+   "fi": "prouve",
+   "pere": "jguilhaume",
+   "mere": "marionB",
+   "note": "Brassier, c'est-à-dire ouvrier agricole payé à la tâche, puis cultivateur à Milhas. Le jour de son mariage, il a trente et un ans et sa femme dix-sept. Il sait signer. D'après un arbre qui cite les registres, il a huit enfants et meurt à Milhas en 1883.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Archives départementales de la Haute-Garonne, Milhas, naissances 1860, acte n° 84 (4 E 4339, vue 107)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": [
+    "d40",
+    "d41",
+    "d42",
+    "d45"
+   ]
+  },
+  "louiseU": {
+   "pr": "Louise Ursule",
+   "s": "F",
+   "nais": "22 avril 1834",
+   "nl": "Milhas (Haute-Garonne)",
+   "fi": "prouve",
+   "pere": "alexandreU",
+   "mere": "marieL",
+   "note": "Brassière. Elle se marie à dix-sept ans. Son nom de famille est en réalité un prénom : son père était un enfant trouvé. Une sœur aînée, elle aussi nommée Louise, était morte en 1830.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Archives départementales du Var, Hyères, mariages 1894, acte n° 10 (7 E 73/78, vue 134)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": [
+    "d40",
+    "d41",
+    "d42",
+    "d45"
+   ]
+  },
+  "jguilhaume": {
+   "pr": "Jean Guilhaume Sourd",
+   "s": "M",
+   "nais": "4 janvier 1795",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "22 septembre 1876",
+   "dl": "Milhas",
+   "age": "81 ans",
+   "fi": "prouve",
+   "pere": "pierreS",
+   "mere": "laffont",
+   "note": "Cultivateur à Milhas. En 1851, il assiste au mariage de son fils et donne son accord. Il a lui-même épousé Jeanne Marie Barrère le 28 avril 1819.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Relevé des mariages de Milhas, Entraide généalogique du Midi toulousain (Geneanet)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": [
+    "d41"
+   ]
+  },
+  "marionB": {
+   "pr": "Jeanne Marie Barrère, dite Marion",
+   "s": "F",
+   "nais": "30 août 1794",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "1er juin 1862",
+   "dl": "Milhas",
+   "age": "67 ans",
+   "fi": "prouve",
+   "pere": "pierreB",
+   "mere": "bouigue",
+   "note": "Ménagère à Milhas. L'acte de mariage de son fils l'appelle Marion.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Relevé des mariages de Milhas, Entraide généalogique du Midi toulousain (Geneanet)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": [
+    "d41"
+   ]
+  },
+  "alexandreU": {
+   "pr": "Alexandre Ursule",
+   "s": "M",
+   "nais": "octobre 1805",
+   "nl": "Toulouse",
+   "dec": "2 février 1870",
+   "dl": "Milhas",
+   "age": "64 ans",
+   "fi": "prouve",
+   "note": "Brassier à Milhas. Il est né à Toulouse en octobre 1805 et serait un enfant trouvé, recueilli par l'hospice. C'est pour cela que son nom ressemble à un prénom de fille. Il épouse Marie Laylle le 14 juillet 1829. Il a vingt-trois ans, elle trente-huit.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Relevé des mariages de Milhas, Entraide généalogique du Midi toulousain (Geneanet)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet : la note « enfant trouvé » vient de cet arbre"
+   ],
+   "documents": [
+    "d41"
+   ]
+  },
+  "marieL": {
+   "pr": "Marie Laylle",
+   "s": "F",
+   "nais": "17 février 1791",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "16 avril 1869",
+   "dl": "Milhas",
+   "age": "78 ans",
+   "fi": "prouve",
+   "pere": "jeanL",
+   "mere": "anneV",
+   "note": "Ménagère à Milhas. Sa fille Louise naît quand elle a quarante-trois ans.",
+   "sources": [
+    "Archives départementales de la Haute-Garonne, Milhas, mariages 1851, acte n° 64 (2 E IM 1641, vue 167)",
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": [
+    "d41"
+   ]
+  },
+  "pierreS": {
+   "pr": "Pierre Sourd",
+   "s": "M",
+   "nais": "19 mars 1764",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "avant 1830",
+   "fi": "arbre",
+   "pere": "jammesS",
+   "mere": "dominiquette",
+   "note": "Il épouse Jeanne Marie Laffont à Milhas le 6 septembre 1794, en pleine Révolution.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "laffont": {
+   "pr": "Jeanne Marie Laffont",
+   "s": "F",
+   "nais": "vers 1766",
+   "nl": "Estadens (Haute-Garonne)",
+   "dec": "15 novembre 1832",
+   "fi": "arbre",
+   "note": "Elle vient d'Estadens, un village voisin.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "pierreB": {
+   "pr": "Pierre Barrère",
+   "s": "M",
+   "nais": "9 septembre 1748",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "2 mars 1810",
+   "fi": "arbre",
+   "pere": "jeanB",
+   "mere": "dencausse",
+   "note": "Il se marie à quarante et un ans, le 14 novembre 1789, quatre mois après la prise de la Bastille.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "bouigue": {
+   "pr": "Louise Bouigue",
+   "s": "F",
+   "nais": "vers 1750",
+   "nl": "Izaut-de-l'Hôtel (Haute-Garonne)",
+   "dec": "11 décembre 1822",
+   "fi": "arbre",
+   "note": "Elle vient d'Izaut-de-l'Hôtel.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "jeanL": {
+   "pr": "Jean Laylle",
+   "s": "M",
+   "nais": "vers 1748",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "23 octobre 1824",
+   "fi": "arbre",
+   "pere": "michelL",
+   "mere": "megardon",
+   "note": "Il vit à La Reberuque, un quartier de Milhas. Marié deux fois.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "anneV": {
+   "pr": "Anne Jeane Varès",
+   "s": "F",
+   "nais": "26 juillet 1749",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "31 juillet 1791",
+   "fi": "arbre",
+   "pere": "guilleaumeV",
+   "mere": "catherineSP",
+   "note": "Elle meurt cinq mois après la naissance de Marie. Sa mère, Catherine Saint-Paul, est la sœur de Dominiquette : les Sourd et les Ursule descendent donc du même couple, Pascal Saint-Pol et Jeanne Junca.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "jammesS": {
+   "pr": "Jammes Sourd",
+   "s": "M",
+   "nais": "vers 1722",
+   "dec": "22 novembre 1777",
+   "fi": "arbre",
+   "pere": "bertrandS",
+   "mere": "duchein",
+   "note": "Il épouse Dominiquette Saint-Paul à Milhas le 19 août 1749. Ils ont au moins sept enfants.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "dominiquette": {
+   "pr": "Dominiquette Saint-Paul",
+   "s": "F",
+   "nais": "27 novembre 1724",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "3 octobre 1792",
+   "fi": "arbre",
+   "pere": "pascalSP",
+   "mere": "junca",
+   "note": "Sœur de Catherine Saint-Paul, autre ancêtre de la branche.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "jeanB": {
+   "pr": "Jean Barrère",
+   "s": "M",
+   "nais": "vers 1715",
+   "dec": "18 mars 1798",
+   "fi": "arbre",
+   "pere": "pierreB2",
+   "mere": "nougues",
+   "note": "Il épouse Guillaumette Dencausse à Milhas le 15 mai 1745.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "dencausse": {
+   "pr": "Guillaumette Dencausse",
+   "s": "F",
+   "nais": "9 avril 1725",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "15 mars 1806",
+   "fi": "arbre",
+   "note": "Mère d'au moins neuf enfants.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "michelL": {
+   "pr": "Michel Laylle",
+   "s": "M",
+   "nais": "vers 1709",
+   "dec": "3 juillet 1779",
+   "fi": "arbre",
+   "pere": "peyL",
+   "mere": "goueilhe",
+   "note": "Marié trois fois. Raymonde Mégardon est sa deuxième femme.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "megardon": {
+   "pr": "Raymonde Mégardon",
+   "s": "F",
+   "nais": "vers 1715",
+   "nl": "Portet-d'Aspet (Haute-Garonne)",
+   "dec": "29 août 1755",
+   "fi": "arbre",
+   "note": "Elle vient de Portet-d'Aspet, près du col.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "guilleaumeV": {
+   "pr": "Guilleaume Varès",
+   "s": "M",
+   "nais": "1er septembre 1707",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "avant 1791",
+   "fi": "arbre",
+   "note": "Parrain d'au moins six enfants du village.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "catherineSP": {
+   "pr": "Catherine Saint-Paul",
+   "s": "F",
+   "nais": "16 décembre 1714",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "30 décembre 1791",
+   "fi": "arbre",
+   "note": "Elle épouse Guilleaume Varès le 23 février 1740. Fille de Pascal Saint-Pol et de Jeanne Junca, comme sa sœur Dominiquette : leurs parents sont placés du côté de Dominiquette.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "bertrandS": {
+   "pr": "Bertrand Sourd",
+   "s": "M",
+   "dec": "avant 1794",
+   "fi": "arbre",
+   "note": "Le plus ancien Sourd connu. Le contrat de mariage est passé le 23 décembre 1704, la noce a lieu à Milhas le 19 février 1705.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "duchein": {
+   "pr": "Marie Duchein",
+   "s": "F",
+   "nais": "10 octobre 1689",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "2 mars 1766",
+   "fi": "arbre",
+   "pere": "jaquesD",
+   "mere": "dufour",
+   "note": "Née le 10 octobre 1689. Si c'est la bonne naissance, elle se marie à quinze ans.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "pascalSP": {
+   "pr": "Pascal Saint-Pol",
+   "s": "M",
+   "nais": "18 avril 1688",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "22 janvier 1761",
+   "fi": "arbre",
+   "pere": "bertrandSP",
+   "mere": "jauzas",
+   "note": "Père de Dominiquette et de Catherine. Deux fois ancêtre de la branche.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "junca": {
+   "pr": "Jeanne Junca",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Dominiquette et de Catherine Saint-Paul.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "pierreB2": {
+   "pr": "Pierre Barrère",
+   "s": "M",
+   "nais": "26 janvier 1690",
+   "nl": "Milhas (Haute-Garonne)",
+   "fi": "arbre",
+   "pere": "mathieuB",
+   "mere": "cabiro",
+   "note": "Parrain d'au moins huit enfants du village.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "nougues": {
+   "pr": "Jeane Nouguès",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Marraine d'une dizaine d'enfants du village.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "peyL": {
+   "pr": "Pey Laille",
+   "s": "M",
+   "nais": "15 mars 1686",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "14 juillet 1740",
+   "fi": "arbre",
+   "pere": "michelL0",
+   "mere": "saune",
+   "note": "Pey est la forme gasconne de Pierre. Il se marie à Milhas le 28 novembre 1711.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "goueilhe": {
+   "pr": "Françoise Goueilhé",
+   "s": "F",
+   "nais": "30 janvier 1688",
+   "nl": "Milhas (Haute-Garonne)",
+   "dec": "5 janvier 1745",
+   "fi": "arbre",
+   "pere": "michelG",
+   "mere": "boue",
+   "note": "Mère de Michel Laylle.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "jaquesD": {
+   "pr": "Jaques Duchein",
+   "s": "M",
+   "nais": "vers 1660",
+   "nl": "Milhas (Haute-Garonne)",
+   "fi": "arbre",
+   "note": "Il épouse Jeanne Dufour à Milhas le 18 janvier 1684.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "dufour": {
+   "pr": "Jeanne Dufour",
+   "s": "F",
+   "nais": "vers 1664",
+   "nl": "Encausse-les-Thermes (Haute-Garonne)",
+   "dec": "24 décembre 1721",
+   "fi": "arbre",
+   "note": "Elle vient d'Encausse-les-Thermes.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "bertrandSP": {
+   "pr": "Bertrand Saint-Pol",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Quatre enfants connus, nés à Milhas entre 1683 et 1696.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "jauzas": {
+   "pr": "Catherine Jauzas",
+   "s": "F",
+   "nais": "vers 1651",
+   "nl": "Saint-Lary (Ariège)",
+   "dec": "26 août 1719",
+   "fi": "arbre",
+   "note": "L'une des plus anciennes personnes de l'arbre. Elle vient de Saint-Lary, de l'autre côté du col, en Ariège.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "mathieuB": {
+   "pr": "Mathieu Barrère",
+   "s": "M",
+   "nais": "vers 1660",
+   "fi": "arbre",
+   "note": "Il épouse Françoise Cabiro à Milhas le 24 mai 1684.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "cabiro": {
+   "pr": "Françoise Cabiro",
+   "s": "F",
+   "nais": "vers 1664",
+   "fi": "arbre",
+   "note": "Marraine de sa petite-fille Françoise en 1715.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "michelL0": {
+   "pr": "Michel Laille",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Pey. Deux enfants connus, nés en 1679 et 1686.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "saune": {
+   "pr": "Catherine Sauné",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Pey Laille.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "michelG": {
+   "pr": "Michel Goueilhé",
+   "s": "M",
+   "nais": "vers 1661",
+   "dec": "23 février 1736",
+   "fi": "arbre",
+   "note": "Il épouse Marie Boué à Milhas le 19 février 1686.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
+  "boue": {
+   "pr": "Marie Boué",
+   "s": "F",
+   "nais": "vers 1668",
+   "fi": "arbre",
+   "note": "Mère de Françoise Goueilhé.",
+   "sources": [
+    "Arbre Geneanet de Christophe Ousset (chrisou31), qui cite les registres de Milhas et d'Aspet"
+   ],
+   "documents": []
+  },
   "raffaela": {
    "s": "F",
    "nais": "9 mai 1915",
@@ -2781,6 +3528,149 @@
     "Athènes, en Grèce",
     "Connu là-bas comme Andreas Karydes",
     "Restaurateur"
+   ]
+  },
+  {
+   "id": "d39",
+   "titre": "La fille des marchands ambulants",
+   "date": "26 janvier 1894",
+   "lieu": "Hyères",
+   "source": "Archives départementales du Var · naissances 1894, acte n° 19, 7 E 73/78",
+   "personnes": [
+    "antoinette",
+    "alexandreS",
+    "bertrande",
+    "antonio"
+   ],
+   "reperes": [
+    "Marie Antoinette Sourd, acte n° 19",
+    "Née à Hyères le 23 janvier, à quatre heures et demie",
+    "Fille d'Alexandre Sourd, né à Milhas, marchand ambulant",
+    "Et de Bertrande Catherine Maupomé, née à Guran",
+    "1, rue de l'Est, « non mariés »",
+    "En marge : reconnue au mariage de ses parents",
+    "Mariée à Marseille le 27 octobre 1934 avec Antonio Lagana"
+   ]
+  },
+  {
+   "id": "d40",
+   "titre": "Deux colporteurs se marient",
+   "date": "27 février 1894",
+   "lieu": "Hyères",
+   "source": "Archives départementales du Var · mariages 1894, acte n° 10, 7 E 73/78",
+   "personnes": [
+    "alexandreS",
+    "bertrande",
+    "jbjustin",
+    "louiseU",
+    "baptisteM",
+    "jeanneD",
+    "antoinette_f0"
+   ],
+   "reperes": [
+    "Alexandre Sourt",
+    "Né à Milhas le 6 décembre 1860, marchand ambulant",
+    "Fils de feu Bertrand Justin Sourt et de Louise Ursule",
+    "Bertrande Catherine Maupomé, veuve Blanchard",
+    "Née à Guran le 26 novembre 1854",
+    "Fille de feu Baptiste Maupomé et de feue Jeanne Davan"
+   ]
+  },
+  {
+   "id": "d41",
+   "titre": "Dix-sept ans et un nom de sainte",
+   "date": "26 novembre 1851",
+   "lieu": "Milhas",
+   "source": "Archives départementales de la Haute-Garonne · Milhas, mariages 1851, acte n° 64, 2 E IM 1641",
+   "personnes": [
+    "jbjustin",
+    "louiseU",
+    "jguilhaume",
+    "marionB",
+    "alexandreU",
+    "marieL"
+   ],
+   "reperes": [
+    "N° 64, mariage de Sourd et Ursule",
+    "Jean Bertrand Justin Sourd, né le 13 avril 1820",
+    "Fils de Jean Guilhaume Sourd et de Marion Barrère",
+    "Louise Ursule, dix-sept ans, née le 22 avril 1834",
+    "Fille d'Alexandre Ursule, brassier, et de Marie Laylle"
+   ]
+  },
+  {
+   "id": "d42",
+   "titre": "Le troisième Alexandre",
+   "date": "7 décembre 1860",
+   "lieu": "Milhas",
+   "source": "Archives départementales de la Haute-Garonne · Milhas, naissances 1860, acte n° 84, 4 E 4339",
+   "personnes": [
+    "alexandreS",
+    "jbjustin",
+    "louiseU"
+   ],
+   "reperes": [
+    "N° 84, Sourd Alexandre, né le 6 décembre 1860",
+    "Né la veille, à dix heures du soir",
+    "Fils de Bertrand Justin Sourd, cultivateur, et de Louise Ursule",
+    "Les deux témoins sont « marchands colporteurs »",
+    "Le père signe"
+   ]
+  },
+  {
+   "id": "d43",
+   "titre": "La fille du meunier",
+   "date": "26 novembre 1854",
+   "lieu": "Guran",
+   "source": "Archives départementales de la Haute-Garonne · Guran, naissances 1854, acte n° 12, 2 E IM 5893",
+   "personnes": [
+    "bertrande",
+    "baptisteM",
+    "jeanneD"
+   ],
+   "reperes": [
+    "Bertrande Catherine Maupomé",
+    "Née le jour même, à dix heures du matin",
+    "Fille de Baptiste Maupomé, meunier, cinquante ans",
+    "Et de Jeanne Davan, ménagère, quarante-quatre ans"
+   ]
+  },
+  {
+   "id": "d44",
+   "titre": "Le père venait de Torre Annunziata",
+   "date": "1er janvier 1908",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · naissances 1908, acte n° 16",
+   "personnes": [
+    "antonio_f0",
+    "francesco"
+   ],
+   "reperes": [
+    "Ernest Marie Lagana",
+    "Né le matin même, 35, boulevard Velten",
+    "Fils de Francesco Lagana, 37 ans, né à Torre Annunziata",
+    "Et d'Anna Cunza, 27 ans",
+    "En marge : mort à Marseille le 3 octobre 1981"
+   ]
+  },
+  {
+   "id": "d45",
+   "titre": "La mort du colporteur",
+   "date": "4 juin 1917",
+   "lieu": "Marseille",
+   "source": "Archives municipales de Marseille · décès 1917, acte n° 622",
+   "personnes": [
+    "alexandreS",
+    "jbjustin",
+    "louiseU",
+    "bertrande"
+   ],
+   "reperes": [
+    "Alexandre Sourd, né à Milhas",
+    "Le 6 décembre 1860",
+    "Marchand, fils de Bertrand Justin Sourd et d'Ursule",
+    "Veuf de Catherine Maupomé",
+    "Mort chez lui"
    ]
   }
  ]
