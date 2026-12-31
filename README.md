@@ -2,7 +2,7 @@
 
 Sauvegarde des recherches sur les familles Karydes, Lagana, Pla et Rua.
 
-- `arbre.json` : 142 personnes, avec dates, lieux, parents, sources et niveau de certitude
+- `arbre.json` : 143 personnes, avec dates, lieux, parents, sources et niveau de certitude
 - `documents/` : 35 actes et extraits d'archives
 
 Ce dépôt est public : les personnes vivantes n'y figurent pas.

@@ -390,11 +390,13 @@
    "dec": "1966",
    "age": "87 ans",
    "fi": "prouve",
-   "note": "Chef de famille à Plaissan en 1936, avec sa femme et son fils Joachin. La transcription automatique lit « Jacquin Ra », né à « Camnet » : c'est le même prénom que son fils, et le même foyer. L'orthographe exacte est à vérifier sur l'original. Un arbre Geneanet le donne né en 1879 et mort en 1966, dix ans de plus que ne le laissait croire le recensement : à vérifier. Aucun Pla n'apparaît à Plaissan avant 1936.",
+   "note": "Chef de famille à Plaissan en 1936, avec sa femme et son fils Joachin. La transcription automatique lit « Jacquin Ra », né à « Camnet » : c'est le même prénom que son fils, et le même foyer. L'orthographe exacte est à vérifier sur l'original. Un arbre Geneanet le donne né en 1879 et mort en 1966, dix ans de plus que ne le laissait croire le recensement : à vérifier. Aucun Pla n'apparaît à Plaissan avant 1936. À Canet lo Roig, le nom est absent de la liste de 1379, mais il y est vers 1700 : Roc Pla et Josepa Capafonts en sont, et leur fille Maria se marie à Ulldecona en 1706. Le village voisin de Rossell compte des dizaines de familles Pla, dont certaines dès avant 1587. Aucun acte ne relie encore Joaquín à elles.",
    "sources": [
     "Recensement de 1936, Plaissan, page 3, ligne 30 (FranceArchives)",
     "Arbre Geneanet mprostak, consulté le 28 décembre 2026",
-    "Liste de Canet lo Roig, 1379 (Archivo del Reino de Valencia, Maestre Racional, n° 11.774, via Raíces Reino de Valencia)"
+    "Liste de Canet lo Roig, 1379 (Archivo del Reino de Valencia, Maestre Racional, n° 11.774, via Raíces Reino de Valencia)",
+    "Arbre Geneanet cristianjurado : Roc Pla et Josepa Capafonts",
+    "Arbre Geneanet fonollosa1 : 198 lignées Pla, surtout à Rossell"
    ],
    "documents": []
   },
@@ -2057,6 +2059,18 @@
    "documents": [
     "d37"
    ]
+  },
+  "col_Vincent": {
+   "pr": "Vincent (Vicente) Pla",
+   "s": "M",
+   "nais": "1898",
+   "nl": "Canet lo Roig (Espagne)",
+   "fi": "averifier",
+   "note": "Né dans le même village que Joaquín et Joachin, et parti lui aussi dans l'Hérault. En 1936, il est cultivateur à Cruzy, rue de la République. Il est espagnol, marié à Berthe Garriguenc, et père de trois enfants. L'aînée a seize ans : il est donc sans doute en France depuis 1920 environ, bien avant l'arrivée de Joaquín à Plaissan. Un frère, un neveu ou un cousin de Joaquín ? Leurs actes de naissance le diraient.",
+   "sources": [
+    "Recensement de 1936, Cruzy (Hérault), rue de la République, ménage 204, relevé Geneanet par oliveform"
+   ],
+   "documents": []
   },
   "col_Michel": {
    "pr": "Michel Karidis",
