@@ -8,7 +8,7 @@
    "fi": "prouve",
    "pere": "michelK",
    "mere": "anastasie",
-   "note": "Né le 26 mars 1907 en Asie Mineure, dans un village écrit « Chatilare » à son mariage et « Chathilarari » à la naissance de Michel. À vingt ans, il est journalier, orphelin de père et de mère, et vit à Marseille, quartier Sainte-Marthe. Il épouse Hélène le 31 mai 1927. En 1931, il est tonnelier à la brasserie du Zénith, boulevard Massenet à Saint-Joseph, et loge aussi son frère Nicolas et sa belle-mère.",
+   "note": "Né le 26 mars 1907 en Asie Mineure, dans un village écrit « Chatilare » à son mariage et « Chathilarari » à la naissance de Michel. À vingt ans, il est journalier, orphelin de père et de mère, et vit à Marseille, quartier Sainte-Marthe. Il épouse Hélène le 31 mai 1927. En 1931, il est tonnelier à la brasserie du Zénith, boulevard Massenet à Saint-Joseph, et loge aussi son frère Nicolas et sa belle-mère. Son nom grec, Καρύδης, a été écrit Karydès, Caridès, Karydis et Karydes. Une bague de famille qui lui est attribuée porte les initiales CC : sans doute Constantin Caridès.",
    "sources": [
     "Archives municipales de Marseille, mariage du 31 mai 1927, copie intégrale reçue le 30 décembre 2026",
     "Archives municipales de Marseille, naissances 1927, acte n° 468, copie intégrale reçue le 30 décembre 2026",
@@ -21,17 +21,21 @@
     "d33",
     "d01",
     "d02",
-    "d19"
+    "d19",
+    "d36"
    ]
   },
   "constantin_f0": {
    "pr": "Nicolas Karydes",
    "s": "M",
-   "nais": "vers 1909",
+   "nais": "15 décembre 1910",
    "nl": "Smyrne (Izmir), Turquie",
+   "dec": "30 août 1994",
+   "dl": "Marseille 12e",
    "fi": "prouve",
-   "note": "Frère de Constantin d'après le recensement de 1931, donc fils de Michel Karydès et d'Anastasie Abadji. En 1931, il est journalier dans une brasserie et vit chez son frère. C'est le seul mariage Karydes de la ville entre 1933 et 1942 : c'est donc très probablement lui. Un Nicolas Karides né à Smyrne le 15 décembre 1910 est mort à Marseille le 30 août 1994 : ce serait la même personne.",
+   "note": "Frère de Constantin d'après le recensement de 1931, donc fils de Michel Karydès et d'Anastasie Abadji. Journalier dans une brasserie en 1931, il devient chef de cave. Il épouse Raffaela Perra à Marseille le 12 juin 1934. Tous deux sont naturalisés français par le décret du 16 juillet 1947. Que le frère de 1931 et le mari de Raffaela soient la même personne est très probable : même nom, même ville natale. Le fichier des décès l'écrit « Karides ».",
    "sources": [
+    "Journal officiel du 27 juillet 1947, page 7348, et rectificatif du 25 avril 1948, page 4051 (Gallica, BnF)",
     "FranceArchives, recensement de Marseille 1931 (transcription automatique), page 17125, lignes 5 à 10",
     "Archives des Bouches-du-Rhône, 1 R 1743, matricule 8048, classe 1930",
     "INSEE, fichier des décès 1994, Marseille 12e",
@@ -40,6 +44,8 @@
    "documents": [
     "d19",
     "d34",
+    "d35",
+    "d36",
     "d09"
    ]
   },
@@ -52,7 +58,7 @@
    "dl": "Marseille, Saint-Joseph",
    "age": "4 ans",
    "fi": "hyp",
-   "note": "Mort à quatre ans chez ses parents, impasse Étienne-Solare à Saint-Joseph. Que ce Nicolas soit le frère de Constantin est très probable, pas encore prouvé.",
+   "note": "Mort à quatre ans chez ses parents, impasse Étienne-Solare à Saint-Joseph. Son acte nomme son père, Nicolas Karydes, employé, et sa mère, Raffaela Perra. Que ce Nicolas soit le frère de Constantin est très probable, pas encore prouvé.",
    "sources": [
     "Archives municipales de Marseille, décès 1938, acte n° 665"
    ],
@@ -1904,6 +1910,22 @@
     "d32"
    ]
   },
+  "raffaela": {
+   "s": "F",
+   "nais": "9 mai 1915",
+   "nl": "Sainte-Elene (Italie)",
+   "fi": "prouve",
+   "note": "Née en Italie, à « Sainte-Elene » : peut-être Quartu Sant'Elena, en Sardaigne. Elle épouse Nicolas à dix-neuf ans et devient française avec lui en 1947. Mère du petit Henri, nommée dans son acte de décès en 1938.",
+   "sources": [
+    "Journal officiel du 27 juillet 1947, page 7348, et rectificatif du 25 avril 1948, page 4051 (Gallica, BnF)",
+    "Archives municipales de Marseille, décès 1938, acte n° 665"
+   ],
+   "documents": [
+    "d09",
+    "d34",
+    "d35"
+   ]
+  },
   "vicedo": {
    "s": "F",
    "nais": "1888",
@@ -2181,7 +2203,8 @@
    "source": "Archives municipales de Marseille · décès 1938, acte n° 665 · 1 E 2981000",
    "personnes": [
     "constantin_c0",
-    "constantin_f0"
+    "constantin_f0",
+    "raffaela"
    ],
    "reperes": [
     "27 octobre 1938, chez ses père et mère",
@@ -2655,11 +2678,44 @@
    "lieu": "Marseille",
    "source": "Archives municipales de Marseille · 3 E 151, table décennale des mariages 1933-1942, vue 190",
    "personnes": [
-    "constantin_f0"
+    "constantin_f0",
+    "raffaela"
    ],
    "reperes": [
     "Karydes Nicolas et Raffaela Perra",
     "Registre 5, le 12 juin 1934"
+   ]
+  },
+  {
+   "id": "d35",
+   "titre": "Français par décret",
+   "date": "27 juillet 1947",
+   "lieu": "Marseille",
+   "source": "Journal officiel, 27 juillet 1947, page 7348 · source gallica.bnf.fr / BnF",
+   "personnes": [
+    "constantin_f0",
+    "raffaela"
+   ],
+   "reperes": [
+    "Nicolas, chef de cave",
+    "Né à Smyrne le 15 décembre 1910",
+    "Raffaela, née le 9 mai 1915 à « Sainte-Elene »"
+   ]
+  },
+  {
+   "id": "d36",
+   "titre": "« Lire : Karydes »",
+   "date": "25 avril 1948",
+   "lieu": "Paris",
+   "source": "Journal officiel, 25 avril 1948, page 4051 · source gallica.bnf.fr / BnF",
+   "personnes": [
+    "constantin_f0",
+    "constantin"
+   ],
+   "reperes": [
+    "Décret du 16 juillet 1947",
+    "« Karydis » était une erreur",
+    "La bonne graphie : Karydes"
    ]
   }
  ]
