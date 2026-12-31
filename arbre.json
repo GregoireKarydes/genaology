@@ -280,9 +280,11 @@
   "francesco": {
    "s": "M",
    "fi": "prouve",
-   "note": "Père d'Antonio, nommé dans son acte de décès.",
+   "note": "Père d'Antonio, nommé dans son acte de décès. Son nom vient du grec lakanas, « jardinier ».",
    "sources": [
-    "Archives municipales de Marseille, décès 1949, acte n° 766"
+    "Archives municipales de Marseille, décès 1949, acte n° 766",
+    "Portale Antenati, Archives d'État de Salerne, mariages de Scafati 1885-1890, 1893 et index 1896",
+    "Geneanet et Cognomix : origine du nom Laganà"
    ],
    "documents": [
     "d05"
@@ -291,9 +293,11 @@
   "antonietta": {
    "s": "F",
    "fi": "prouve",
-   "note": "Mère d'Antonio, nommée dans son acte de décès. L'orthographe Femiani reste incertaine : la frappe est abîmée.",
+   "note": "Mère d'Antonio, nommée dans son acte de décès. La frappe est abîmée, mais Femiani est un vrai nom de la région : on le trouve à Naples, à Salerne et à Montoro.",
    "sources": [
-    "Archives municipales de Marseille, décès 1949, acte n° 766"
+    "Archives municipales de Marseille, décès 1949, acte n° 766",
+    "Portale Antenati, Archives d'État de Salerne, mariages de Scafati 1885-1890, 1893 et index 1896",
+    "Portale Antenati : répartition du nom Femiani"
    ],
    "documents": [
     "d05"
