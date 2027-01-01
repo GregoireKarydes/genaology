@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Arbre généalogique</title>
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%;background:#f4f3ee;color:#23231f;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;justify-content:center;max-width:380px;margin:auto;padding:24px;text-align:center}
+h1{font:400 30px/1.2 "Iowan Old Style",Palatino,Georgia,serif;margin:0 0 8px}p{margin:0 0 22px;color:#5d5c54}
+input,button{font:inherit;width:100%;min-height:52px;border-radius:14px;border:1px solid #d9d6ca;padding:0 16px;text-align:center}input{background:#fff;color:#23231f}
+button{background:#23231f;color:#fff;border:0;margin-top:10px;cursor:pointer}button:disabled{opacity:.6}:focus-visible{outline:2px solid #8a6a35;outline-offset:2px}
+#e{min-height:24px;margin:14px 0 0;color:#a8452c}[hidden]{display:none!important}</style></head>
+<body><main><h1 id="h">Ouverture de l'arbre</h1><p id="s" role="status">Un instant…</p><form id="f" hidden><input id="c" aria-label="Code famille" placeholder="Code famille" autocapitalize="none" autocomplete="current-password" spellcheck="false"><button id="b">Ouvrir</button></form><p id="e" role="alert"></p></main>
+<script>
+(()=>{const $=i=>document.getElementById(i),K='arbre_code',N=c=>c.toLowerCase().replace(/[^a-z0-9]/g,''),T=u=>fetch(u+'?t='+Date.now(),{cache:'no-store'});
+const st={get(){try{return localStorage.getItem(K)}catch(e){return null}},set(v){try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(e){}}};
+const ask=m=>{$('h').textContent="L'arbre de la famille";$('s').textContent='Entrez le code que la famille vous a donné.';$('f').hidden=false;$('b').disabled=false;$('b').textContent='Ouvrir';$('e').textContent=m||''};
+// applique les modifications faites dans arbre.json
+function maj(D,base,J,AL){const P=D.P,al=k=>P[k]?k:k.replace(/^(p1|m1)(?=_|$)/,m=>AL[m]||m),F={pr:'pr',s:'s',nais:'nais',nl:'nl',dec:'dec',dl:'dl',age:'age',fi:'fi',note:'note',pere:'pere',mere:'mere',sources:'src'},Q=J.personnes||{};
+ const nv=[];for(const k0 in Q){const q=Q[k0],b=base[k0],k=al(k0);if(!P[k]){if(!q.pr||!/^[\w-]+$/.test(k))continue;P[k]={id:k,n:q.pr,pr:q.pr,s:q.s=='F'?'F':'M',fi:'averifier',note:'',src:[],img:[]};nv.push(k)}
+  for(const c in F){const a=JSON.stringify(q[c]),o=JSON.stringify(b?b[c]:undefined);if(a===o)continue;const d=F[c];if(q[c]===undefined||q[c]==='')delete P[k][d];else if(c=='sources')P[k].src=[].concat(q[c]).map(String);else if(c=='pere'||c=='mere')P[k][d]=al(String(q[c]));else if(c!='fi'||['prouve','declare','arbre','hyp','averifier'].includes(q[c]))P[k][d]=String(q[c]);if(c=='pr')P[k].n=P[k].pr||P[k].n}}
+ for(const k in P)for(const c of['pere','mere'])if(P[k][c]&&!P[P[k][c]])delete P[k][c];
+ const ga=k=>{let a=new Set,p=[k];while(p.length){const x=p.pop();if(a.has(x))continue;a.add(x);['pere','mere'].forEach(c=>P[x][c]&&p.push(P[x][c]))}return a};
+ for(const k of nv)for(const c of['pere','mere'])if(P[k][c]&&ga(P[k][c]).has(k))delete P[k][c];
+ for(let n=0;n<nv.length;n++)for(const k of nv){const e=Object.keys(P).find(x=>P[x].pere==k||P[x].mere==k);if(e&&P[e].g!==undefined){P[k].g=P[e].g+1;P[k].br=P[e].br;P[k].role=(P[k].g+1)+'e génération'}}}
+// surveille le dépôt : version du site et arbre.json
+const veille=`<script>(()=>{const V0=__V__,A0=__A__;let u=Date.now(),t;['pointerdown','keydown','scroll','wheel','touchmove'].forEach(e=>addEventListener(e,()=>u=Date.now(),{capture:true,passive:true}));
+const g=f=>fetch(f+'?t='+Date.now(),{cache:'no-store'}),hx=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+async function w(){if(t||!navigator.onLine)return;try{const r=await Promise.all([g('version.json'),g('arbre.json')]);if(!r[0].ok||!r[1].ok)return;const v=(await r[0].json()).v,s=await r[1].text();try{JSON.parse(s)}catch(e){return}if(v==V0&&await hx(s)==A0)return;
+ if(document.hidden||Date.now()-u>60000)return location.reload();t=document.createElement('button');t.textContent="L'arbre a été mis à jour. Afficher";t.id='maj_';t.style.cssText='position:fixed;z-index:999;left:50%;transform:translateX(-50%);top:calc(70px + env(safe-area-inset-top));background:#23231f;color:#fff;border-radius:99px;padding:13px 20px;white-space:nowrap;box-shadow:0 8px 28px rgba(0,0,0,.25)';t.onclick=()=>location.reload();document.body.appendChild(t)}catch(e){}}
+setInterval(w,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)w()});addEventListener('online',w);window.verifier_=w})()<\/script>`;
+async function open(code,auto){$('b').disabled=true;$('b').textContent='Ouverture…';$('e').textContent='';let V,bin,js;
+ try{const r=await Promise.all([T('version.json'),T('arbre.json')]);if(!r[0].ok)throw 0;V=await r[0].json();js=r[1].ok?await r[1].text():'';const d=await fetch('donnees.bin?v='+V.v);if(!d.ok)throw 0;bin=await d.arrayBuffer()}catch(e){ask('La connexion a échoué. Réessayez.');return}
+ let X;try{const s=crypto.subtle,m=await s.importKey('raw',new TextEncoder().encode(N(code)),'PBKDF2',false,['deriveKey']),k=await s.deriveKey({name:'PBKDF2',hash:'SHA-256',iterations:V.it,salt:Uint8Array.from(V.sel.match(/../g),h=>parseInt(h,16))},m,{name:'AES-GCM',length:256},false,['decrypt']);
+  const z=await s.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},k,bin.slice(12));X=JSON.parse(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text())}catch(e){if(e&&e.name=='OperationError'){st.set(null);ask(auto?'':"Ce code n'est pas le bon.")}else ask('Ce navigateur est trop ancien pour ouvrir le site. Mettez-le à jour.');return}
+ st.set(N(code));try{maj(X.D,X.base,JSON.parse(js),X.al)}catch(e){}
+ const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(js)))].map(b=>b.toString(16).padStart(2,'0')).join(''),S=o=>JSON.stringify(o).replace(/</g,'\\u003c');
+ const out=X.tpl.replace('/*DATA*/',()=>S(X.D)).replace('/*IMG*/',()=>S(X.I)).replace('<head>','<head><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">').replace('</body>',()=>veille.replace('__V__',S(V.v)).replace('__A__',S(h))+'</body>');
+ document.open();document.write(out);document.close()}
+$('f').onsubmit=e=>{e.preventDefault();open($('c').value)};
+const q=(location.hash.match(/code=([\w-]+)/)||[])[1];if(q)history.replaceState(null,'',location.pathname);const c=q||st.get();c?open(c,!q):ask()})();
+</script></body></html>
