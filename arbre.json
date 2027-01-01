@@ -427,19 +427,74 @@
    "pr": "Joachim (Joaquín) Pla",
    "s": "M",
    "nais": "1879",
-   "nl": "Canet lo Roig (Espagne)",
+   "nl": "Canet lo Roig ou Rossell (Espagne)",
    "dec": "1966",
    "age": "87 ans",
    "fi": "prouve",
-   "mere": "ninerola",
-   "note": "Chef de famille à Plaissan en 1936, avec sa femme et son fils Joachin. La transcription automatique lit « Jacquin Ra », né à « Camnet » : c'est le même prénom que son fils, et le même foyer. L'orthographe exacte est à vérifier sur l'original. Un arbre Geneanet le donne né en 1879 et mort en 1966, dix ans de plus que ne le laissait croire le recensement : à vérifier. Aucun Pla n'apparaît à Plaissan avant 1936. À Canet lo Roig, le nom est absent de la liste de 1379, mais il y est vers 1700 : Roc Pla et Josepa Capafonts en sont, et leur fille Maria se marie à Ulldecona en 1706. Le village voisin de Rossell compte des dizaines de familles Pla, dont certaines dès avant 1587. Aucun acte ne relie encore Joaquín à elles.",
+   "pere": "pl2",
+   "mere": "pl3",
+   "note": "Chef de famille à Plaissan en 1936, avec sa femme Vicenta et son fils Joachin. Le recensement le dit né à « Camnet », donc Canet lo Roig. Deux arbres Geneanet le rattachent pourtant à Rossell, le village voisin : l'un donne ses dates, 1879-1966, et l'appelle Joaquin Pla Niñerola, l'autre cite un Joaquim Pla Niñerola parmi les enfants de Juan Pla et Maria Niñerola. Il serait enterré à Vendémian. Tout ce qui précède repose sur ces arbres : son acte de naissance, vers 1879, en serait la preuve. Aucun Pla n'apparaît à Plaissan avant 1936.",
    "sources": [
     "Recensement de 1936, Plaissan, page 3, ligne 30 (FranceArchives)",
     "Arbre Geneanet mprostak, consulté le 28 décembre 2026",
     "Liste de Canet lo Roig, 1379 (Archivo del Reino de Valencia, Maestre Racional, n° 11.774, via Raíces Reino de Valencia)",
-    "Arbre Geneanet milde34 (Mathilde Thomé), consulté le 1er janvier 2027",
-    "Arbre Geneanet cristianjurado : Roc Pla et Josepa Capafonts",
-    "Arbre Geneanet fonollosa1 : 198 lignées Pla, surtout à Rossell"
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027, qui le rattache à Juan Pla et Maria Niñerola",
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027 : Joaquim Pla Niñerola, sans date"
+   ],
+   "documents": []
+  },
+  "joaquin_f0": {
+   "pr": "Domingo Pla Niñerola",
+   "s": "M",
+   "nais": "1870",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Il épouse Joaquima Querol Mitjavila en 1894.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "joaquin_f1": {
+   "pr": "Vicenta Pla Niñerola",
+   "s": "F",
+   "nais": "1882",
+   "nl": "Rossell (Espagne)",
+   "dec": "1961",
+   "fi": "arbre",
+   "note": "Elle épouse Manuel Rodríguez Querol en 1905.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "joaquin_f2": {
+   "pr": "Josep Pla Niñerola",
+   "s": "M",
+   "nais": "1887",
+   "nl": "Rossell (Espagne)",
+   "dec": "1958",
+   "fi": "arbre",
+   "note": "Il épouse Maria Pla Meseguer en 1912.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "joaquin_f3": {
+   "pr": "Dolors Pla Niñerola",
+   "s": "F",
+   "nais": "1890",
+   "nl": "Rossell (Espagne)",
+   "dec": "1964",
+   "fi": "arbre",
+   "note": "Elle épouse Tibúrcio Verge Cid en 1913.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
    ],
    "documents": []
   },
@@ -451,11 +506,11 @@
    "dec": "1969",
    "age": "82 ans",
    "fi": "prouve",
-   "note": "Mère de Joachin. Le recensement de 1936 la transcrivait « Niente », née en 1888 : la lecture « Vicenta » restait incertaine. Un arbre Geneanet confirme le prénom et donne enfin son nom de jeune fille, Verges, ainsi que ses dates, 1887-1969. Elle est enterrée à Vendémian, d'après un second arbre.",
+   "note": "Mère de Joachin. Le recensement de 1936 la transcrivait « Niente », née en 1888 : la lecture « Vicenta » restait incertaine. Un arbre Geneanet confirme le prénom et donne enfin son nom de jeune fille, Verges, ainsi que ses dates, 1887-1969. Elle serait enterrée à Vendémian, d'après un second arbre. Son nom s'écrit souvent Verge dans cette région.",
    "sources": [
     "Recensement de 1936, Plaissan, page 4, ligne 1 (FranceArchives)",
     "Arbre Geneanet mprostak, consulté le 28 décembre 2026",
-    "Arbre Geneanet milde34 (Mathilde Thomé), consulté le 1er janvier 2027 : sépulture à Vendémian"
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027 : sépulture à Vendémian"
    ],
    "documents": []
   },
@@ -2666,15 +2721,1528 @@
    ],
    "documents": []
   },
-  "ninerola": {
-   "pr": "Niñerola (prénom à retrouver)",
-   "s": "F",
-   "nl": "Canet lo Roig ou Rossell, probable",
+  "pl2": {
+   "pr": "Juan Pla Arnau",
+   "s": "M",
+   "nais": "1827",
+   "nl": "Rossell (Espagne)",
+   "dec": "19 janvier 1905",
+   "dl": "Rossell",
    "fi": "arbre",
-   "note": "Mère de Joaquín. Un arbre en ligne, distinct du premier, l'appelle « Joaquin Pla Niñerola ». En Espagne, on porte le nom de son père, puis celui de sa mère : la sienne s'appelait donc Niñerola. Le nom est ancien à Canet lo Roig et à Rossell, le village voisin, où Pla et Niñerola se marient entre eux. Son prénom reste inconnu.",
+   "pere": "pl4",
+   "mere": "pl5",
+   "note": "Laboureur à Rossell. Il épouse Joaquima Querol le 15 septembre 1857 et en a une fille, Joaquima, en 1865. Avec Maria Niñerola, il a ensuite cinq enfants connus. Il meurt à soixante-dix-huit ans.",
    "sources": [
-    "Arbre Geneanet milde34 (Mathilde Thomé), consulté le 1er janvier 2027",
-    "Arbre Geneanet fonollosa1 : familles Niñerola de Canet lo Roig et de Rossell"
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl2_f0": {
+   "pr": "Vicenta Pla Arnau",
+   "s": "F",
+   "nais": "1823",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Sœur aînée de Juan.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl2_f1": {
+   "pr": "Maria Pla Arnau",
+   "s": "F",
+   "nais": "1829",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1897",
+   "fi": "arbre",
+   "note": "Sœur de Juan.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl2_f2": {
+   "pr": "Climenta Pla Arnau",
+   "s": "F",
+   "nais": "1837",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1914",
+   "fi": "arbre",
+   "note": "Sœur de Juan.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl2_f4": {
+   "pr": "Rosa Pla Arnau",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1865",
+   "fi": "arbre",
+   "note": "Sœur de Juan.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl3": {
+   "pr": "Maria Niñerola Mariner",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl6",
+   "mere": "pl7",
+   "note": "Mère de Joaquín. Ses enfants portent son nom après celui de leur père, comme le veut l'usage espagnol : Pla Niñerola.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl4": {
+   "pr": "Juan Pla Pla",
+   "s": "M",
+   "dec": "avant 1862",
+   "fi": "arbre",
+   "pere": "pl8",
+   "mere": "pl9",
+   "note": "Ses deux parents s'appelaient Pla. Il épouse Maria Arnau à Rossell le 22 juin 1815.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl5": {
+   "pr": "Maria Arnau Pla",
+   "s": "F",
+   "dec": "avant 1848",
+   "fi": "arbre",
+   "pere": "pl10",
+   "mere": "pl11",
+   "note": "Elle a au moins six enfants.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl6": {
+   "pr": "Ramon Niñerola Baila",
+   "s": "M",
+   "nais": "1814",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1893",
+   "fi": "arbre",
+   "pere": "pl12",
+   "mere": "pl13",
+   "note": "Laboureur. Il épouse Rosa Mariner à Rossell le 9 décembre 1833.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl7": {
+   "pr": "Rosa Mariner Mitjavila",
+   "s": "F",
+   "nais": "1817",
+   "nl": "Rossell (Espagne)",
+   "dec": "13 juin 1893",
+   "dl": "Rossell",
+   "fi": "arbre",
+   "pere": "pl14",
+   "mere": "pl15",
+   "note": "Elle se marie à seize ans environ.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl8": {
+   "pr": "Gregori Pla",
+   "s": "M",
+   "dec": "avant 1800",
+   "fi": "arbre",
+   "note": "Père de Juan Pla Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl9": {
+   "pr": "Vicenta Pla Cardona",
+   "s": "F",
+   "dec": "avant 1814",
+   "fi": "arbre",
+   "pere": "pl18",
+   "mere": "pl19",
+   "note": "Mère de Juan Pla Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl10": {
+   "pr": "Francisco Arnau Fonollosa",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1850",
+   "fi": "arbre",
+   "pere": "pl20",
+   "mere": "pl21",
+   "note": "Père de Maria Arnau Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl11": {
+   "pr": "Rosa Pla Minguet",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1863",
+   "fi": "arbre",
+   "pere": "pl22",
+   "mere": "pl23",
+   "note": "Mère de Maria Arnau Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl12": {
+   "pr": "Joan Niñerola Grau",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1871",
+   "fi": "arbre",
+   "pere": "pl24",
+   "mere": "pl25",
+   "note": "Il épouse Maria Baila à Rossell le 6 décembre 1813.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl13": {
+   "pr": "Maria Baila Benet",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1878",
+   "fi": "arbre",
+   "pere": "pl26",
+   "mere": "pl27",
+   "note": "Mère de Ramon Niñerola Baila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl14": {
+   "pr": "Josep Mariner Segura",
+   "s": "M",
+   "dec": "avant 1871",
+   "fi": "arbre",
+   "pere": "pl28",
+   "mere": "pl29",
+   "note": "Il épouse Magdalena Mitjavila à Rossell le 19 juillet 1812.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl15": {
+   "pr": "Magdalena Mitjavila Todó",
+   "s": "F",
+   "nais": "1788",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1877",
+   "fi": "arbre",
+   "pere": "pl30",
+   "mere": "pl31",
+   "note": "Mère de Rosa Mariner Mitjavila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl18": {
+   "pr": "Joan Pla",
+   "s": "M",
+   "dec": "avant 1799",
+   "fi": "arbre",
+   "note": "Père de Vicenta Pla Cardona.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl19": {
+   "pr": "Maria Cardona",
+   "s": "F",
+   "dec": "avant 1799",
+   "fi": "arbre",
+   "note": "Mère de Vicenta Pla Cardona.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl20": {
+   "pr": "Josep Arnau Fontes",
+   "s": "M",
+   "dec": "avant 1762",
+   "dl": "Rossell",
+   "fi": "arbre",
+   "pere": "pl40",
+   "mere": "pl41",
+   "note": "Il épouse Teresa Josefa Fonollosa à Rossell le 20 août 1754. L'autre arbre l'appelle Arnau Fonollosa.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl21": {
+   "pr": "Teresa Josefa Fonollosa Cavaller",
+   "s": "F",
+   "nais": "vers 1740",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl42",
+   "mere": "pl43",
+   "note": "Veuve, elle se remarie avec Miquel Pla Beltran le 25 juin 1762. Les arbres la font mourir à Vallibona en 1833 : elle aurait eu plus de quatre-vingt-dix ans, ce qui reste à vérifier.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl22": {
+   "pr": "Joaquim Pla Jaquer",
+   "s": "M",
+   "fi": "arbre",
+   "pere": "pl44",
+   "mere": "pl45",
+   "note": "Laboureur.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl23": {
+   "pr": "Tomasa Minguet",
+   "s": "F",
+   "dec": "vers 1806",
+   "dl": "Rossell",
+   "fi": "arbre",
+   "note": "Mère de Rosa Pla Minguet.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl24": {
+   "pr": "Antònio Niñerola Fonollosa",
+   "s": "M",
+   "dec": "avant 1805",
+   "dl": "Rossell",
+   "fi": "arbre",
+   "note": "Père de Joan Niñerola Grau.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl25": {
+   "pr": "Manuela Grau Sabater",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Joan Niñerola Grau.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl26": {
+   "pr": "Manuel Baila Fonollosa",
+   "s": "M",
+   "dec": "avant 1843",
+   "fi": "arbre",
+   "pere": "pl52",
+   "mere": "pl53",
+   "note": "Il épouse Josefa Benet à Vallibona en 1787.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl27": {
+   "pr": "Josefa Benet Pla",
+   "s": "F",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl54",
+   "mere": "pl55",
+   "note": "Elle quitte la montagne de Vallibona pour Rossell.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl28": {
+   "pr": "Pere Mariner Pla",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1812",
+   "fi": "arbre",
+   "pere": "pl56",
+   "mere": "pl57",
+   "note": "Père de Josep Mariner Segura.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl29": {
+   "pr": "Josefa Segura Ferrer",
+   "s": "F",
+   "nl": "Castell de Cabres (Espagne)",
+   "dec": "avant 1812",
+   "fi": "arbre",
+   "note": "Mère de Josep Mariner Segura.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl30": {
+   "pr": "Pau Mitjavila",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1822",
+   "fi": "arbre",
+   "note": "Laboureur.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl31": {
+   "pr": "Isabel Todó Pla",
+   "s": "F",
+   "fi": "arbre",
+   "pere": "pl62",
+   "mere": "pl63",
+   "note": "Mère de Magdalena Mitjavila Todó.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl40": {
+   "pr": "Joan Arnau",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Josep Arnau Fontes.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl41": {
+   "pr": "Rita Fontes Pla",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl82",
+   "mere": "pl83",
+   "note": "Mère de Josep Arnau Fontes.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl42": {
+   "pr": "Francisco Fonollosa Bel",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1809",
+   "fi": "arbre",
+   "pere": "pl84",
+   "mere": "pl85",
+   "note": "Il épouse Vicenta Cavaller à Rossell en 1730.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl43": {
+   "pr": "Vicenta Cavaller Ferreres",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1809",
+   "fi": "arbre",
+   "pere": "pl86",
+   "mere": "pl87",
+   "note": "Mère de Teresa Josefa Fonollosa Cavaller.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl44": {
+   "pr": "Josep Pla",
+   "s": "M",
+   "fi": "arbre",
+   "pere": "pl88",
+   "note": "Père de Joaquim Pla Jaquer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl45": {
+   "pr": "Josefa Jaquer",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Joaquim Pla Jaquer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl52": {
+   "pr": "Salvador Baila Vidal",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl104",
+   "mere": "pl105",
+   "note": "Il épouse Bàrbara Fonollosa à Rossell le 7 janvier 1755.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl53": {
+   "pr": "Bàrbara Fonollosa Calduch",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl106",
+   "mere": "pl107",
+   "note": "Mère de Manuel Baila Fonollosa.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl54": {
+   "pr": "Macià Domingo Benet Meseguer",
+   "s": "M",
+   "nais": "22 février 1730",
+   "nl": "Vallibona (Espagne)",
+   "dec": "1792",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "pere": "pl108",
+   "mere": "pl109",
+   "note": "Il épouse Vicenta Pla à Vallibona le 27 novembre 1754.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl55": {
+   "pr": "Vicenta Josepa Francesca Pla Eiximeno",
+   "s": "F",
+   "nais": "1733",
+   "nl": "Vallibona (Espagne)",
+   "dec": "avant 1802",
+   "fi": "arbre",
+   "pere": "pl110",
+   "mere": "pl111",
+   "note": "Mère de Josefa Benet Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl56": {
+   "pr": "Pere Mariner Muñoz",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Laboureur. Marié à Rossell avant 1730.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl57": {
+   "pr": "Maria Pla Meseguer",
+   "s": "F",
+   "fi": "arbre",
+   "pere": "pl114",
+   "mere": "pl115",
+   "note": "Mère de Pere Mariner Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl62": {
+   "pr": "Joaquim Todó",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Père d'Isabel Todó Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl63": {
+   "pr": "Teresa Pla",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Mère d'Isabel Todó Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl82": {
+   "pr": "Joan Fontes Cavaller",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1742",
+   "fi": "arbre",
+   "pere": "pl164",
+   "mere": "pl165",
+   "note": "Il se marie une première fois à Rossell le 12 juin 1706.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl83": {
+   "pr": "Potenciana Pla",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1742",
+   "fi": "arbre",
+   "note": "Mère de Rita Fontes Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl84": {
+   "pr": "Francisco Fonollosa Meseguer",
+   "s": "M",
+   "nais": "vers 1645",
+   "dec": "avant 1734",
+   "fi": "arbre",
+   "pere": "pl168",
+   "mere": "pl169",
+   "note": "Laboureur. Il épouse Barbara Cavaller à Rossell le 12 octobre 1670, puis Tomasa Bel. Il a des descendants des deux mariages dans cet arbre.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl85": {
+   "pr": "Tomasa Bel",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Francisco Fonollosa Bel.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl86": {
+   "pr": "Domingo Cavaller Aloy",
+   "s": "M",
+   "dec": "avant 1782",
+   "fi": "arbre",
+   "pere": "pl172",
+   "mere": "pl173",
+   "note": "Père de Vicenta Cavaller Ferreres.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl87": {
+   "pr": "Margarida Ferreres",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Vicenta Cavaller Ferreres.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl88": {
+   "pr": "Agustí Pla",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Josep Pla.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl104": {
+   "pr": "Josep Baila Meseguer",
+   "s": "M",
+   "fi": "arbre",
+   "pere": "pl208",
+   "mere": "pl209",
+   "note": "Père de Salvador Baila Vidal.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl105": {
+   "pr": "Rosa Vidal",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Salvador Baila Vidal.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl106": {
+   "pr": "Vicent Francesc Fonollosa Cavaller",
+   "s": "M",
+   "nais": "21 janvier 1681",
+   "nl": "Vallibona (Espagne)",
+   "dec": "avant 1754",
+   "fi": "arbre",
+   "pere": "pl84",
+   "mere": "pl213",
+   "note": "Il épouse Josefa Calduch à Rossell en 1706.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl107": {
+   "pr": "Josefa Calduch Bel",
+   "s": "F",
+   "nl": "Xert (Espagne)",
+   "dec": "avant 1754",
+   "fi": "arbre",
+   "pere": "pl214",
+   "mere": "pl215",
+   "note": "Mère de Bàrbara Fonollosa Calduch.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl108": {
+   "pr": "Josep Domingo Macià Benet Segura",
+   "s": "M",
+   "nais": "1699",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl216",
+   "mere": "pl217",
+   "note": "Père de Macià Domingo Benet Meseguer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl109": {
+   "pr": "Tomasa Aurora Meseguer Prades",
+   "s": "F",
+   "nais": "1698",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl218",
+   "mere": "pl219",
+   "note": "Mère de Macià Domingo Benet Meseguer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl110": {
+   "pr": "Domingo Josep Pla Salom",
+   "s": "M",
+   "nais": "1er avril 1705",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl220",
+   "mere": "pl221",
+   "note": "Père de Vicenta Josepa Francesca Pla Eiximeno.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl111": {
+   "pr": "Rita Eiximeno Roig",
+   "s": "F",
+   "fi": "arbre",
+   "pere": "pl222",
+   "mere": "pl223",
+   "note": "Mère de Vicenta Josepa Francesca Pla Eiximeno.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl114": {
+   "pr": "Gabriel Pla Gavaldà",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1764",
+   "fi": "arbre",
+   "pere": "pl228",
+   "mere": "pl229",
+   "note": "Il épouse Vicenta Meseguer à Rossell en 1704.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl115": {
+   "pr": "Vicenta Meseguer Mitjavila",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1764",
+   "fi": "arbre",
+   "pere": "pl230",
+   "mere": "pl231",
+   "note": "Mère de Maria Pla Meseguer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl164": {
+   "pr": "Pere Fontes",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Père de Joan Fontes Cavaller.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl165": {
+   "pr": "Rosa Cavaller",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1706",
+   "fi": "arbre",
+   "note": "Mère de Joan Fontes Cavaller.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl168": {
+   "pr": "Macià Fonollosa",
+   "s": "M",
+   "nais": "vers 1620",
+   "nl": "Vallibona (Espagne)",
+   "dec": "26 juin 1694",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "note": "Laboureur. Il épouse Marcel·la Meseguer à Vallibona le 25 juin 1645.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl169": {
+   "pr": "Marcel·la Meseguer",
+   "s": "F",
+   "nl": "Vallibona (Espagne)",
+   "dec": "9 février 1693",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "note": "L'arbre la dit née en 1598, ce qui la ferait mère à quarante-sept ans : date à vérifier.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl172": {
+   "pr": "Jaume Cavaller",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Père de Domingo Cavaller Aloy.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl173": {
+   "pr": "Paula Aloy",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Domingo Cavaller Aloy.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl208": {
+   "pr": "Miquel Baila Calduch",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl416",
+   "mere": "pl417",
+   "note": "Laboureur. Il se marie à Vallibona le 26 janvier 1693.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl209": {
+   "pr": "Teresa Àgueda Meseguer Querol",
+   "s": "F",
+   "nais": "1671",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl418",
+   "mere": "pl419",
+   "note": "Mère de Josep Baila Meseguer.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl213": {
+   "pr": "Barbara Cavaller Aloy",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "pere": "pl172",
+   "mere": "pl173",
+   "note": "Première épouse de Francisco Fonollosa.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl214": {
+   "pr": "Gabriel Calduch",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Josefa Calduch Bel.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl215": {
+   "pr": "Josefa Bel",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Josefa Calduch Bel.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl216": {
+   "pr": "Domingo Lluís Benet Cavaller",
+   "s": "M",
+   "nais": "1671",
+   "nl": "Vallibona (Espagne)",
+   "dec": "1752",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "pere": "pl432",
+   "mere": "pl433",
+   "note": "Il épouse Joana Agna Segura à Vallibona le 13 février 1697.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl217": {
+   "pr": "Joana Agna Segura Fonollosa",
+   "s": "F",
+   "nais": "5 avril 1668",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl434",
+   "mere": "pl435",
+   "note": "Mère de Josep Domingo Macià Benet Segura.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl218": {
+   "pr": "Joan Meseguer Amela",
+   "s": "M",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl436",
+   "mere": "pl437",
+   "note": "Il épouse Anna Maria Prades à Vallibona en 1680.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl219": {
+   "pr": "Anna Maria Prades Cardona",
+   "s": "F",
+   "nais": "1658",
+   "nl": "Vallibona (Espagne)",
+   "dec": "1733",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "pere": "pl438",
+   "mere": "pl439",
+   "note": "Mère de Tomasa Aurora Meseguer Prades.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl220": {
+   "pr": "Josep Domingo Pla Cortiella",
+   "s": "M",
+   "nais": "vers 1654",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl440",
+   "mere": "pl441",
+   "note": "Il épouse Maria Salom à Vallibona en 1695.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl221": {
+   "pr": "Maria Salom Balaguer",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Domingo Josep Pla Salom.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl222": {
+   "pr": "Miquel Eiximeno",
+   "s": "M",
+   "nl": "Catí (Espagne)",
+   "fi": "arbre",
+   "note": "Père de Rita Eiximeno Roig.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl223": {
+   "pr": "Agnès Roig",
+   "s": "F",
+   "nl": "Catí (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Rita Eiximeno Roig.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl228": {
+   "pr": "Gabriel Pla",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1688",
+   "dl": "Rossell",
+   "fi": "arbre",
+   "note": "Le plus ancien Pla de Rossell dans cette lignée.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl229": {
+   "pr": "Esperança Gavaldà",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Gabriel Pla Gavaldà.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl230": {
+   "pr": "Pere Meseguer",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1732",
+   "fi": "arbre",
+   "note": "Père de Vicenta Meseguer Mitjavila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl231": {
+   "pr": "Maria Mitjavila",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "dec": "avant 1732",
+   "fi": "arbre",
+   "note": "Mère de Vicenta Meseguer Mitjavila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl416": {
+   "pr": "Rafael Baila",
+   "s": "M",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Père de Miquel Baila Calduch.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl417": {
+   "pr": "Margarida Calduch",
+   "s": "F",
+   "nl": "Rossell (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Miquel Baila Calduch.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl418": {
+   "pr": "Agustí Meseguer",
+   "s": "M",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "note": "Il épouse Bàrbara Querol à Vallibona le 5 mars 1647.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl419": {
+   "pr": "Bàrbara Querol",
+   "s": "F",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Teresa Àgueda Meseguer Querol.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl432": {
+   "pr": "Marc Benet",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Domingo Lluís Benet Cavaller.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl433": {
+   "pr": "Elisabet Cavaller",
+   "s": "F",
+   "dec": "1678",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "note": "Mère de Domingo Lluís Benet Cavaller.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl434": {
+   "pr": "Miquel Segura Redon",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Joana Agna Segura Fonollosa.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl435": {
+   "pr": "Agueda Vicenta Fonollosa Sebastià",
+   "s": "F",
+   "nais": "1er février 1627",
+   "nl": "Vallibona (Espagne)",
+   "dec": "6 février 1694",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "pere": "pl870",
+   "mere": "pl871",
+   "note": "Mère de Joana Agna Segura Fonollosa.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl436": {
+   "pr": "Miquel Jeroni Meseguer Mitjavila",
+   "s": "M",
+   "nais": "29 septembre 1621",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl872",
+   "mere": "pl873",
+   "note": "Père de Joan Meseguer Amela.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl437": {
+   "pr": "Francesca Amela",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Joan Meseguer Amela.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl438": {
+   "pr": "Andreu Prades",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père d'Anna Maria Prades Cardona.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl439": {
+   "pr": "Apolònia Cardona",
+   "s": "F",
+   "dec": "avant 1690",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "note": "Mère d'Anna Maria Prades Cardona.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl440": {
+   "pr": "Francesc Domingo Pla Bonet",
+   "s": "M",
+   "nais": "31 octobre 1626",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl880",
+   "mere": "pl881",
+   "note": "Il épouse Gràcia Cortiella à Vallibona le 10 juillet 1651.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl441": {
+   "pr": "Gràcia Cortiella Segura",
+   "s": "F",
+   "nais": "18 février 1626",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "pere": "pl882",
+   "mere": "pl883",
+   "note": "Mère de Josep Domingo Pla Cortiella.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl870": {
+   "pr": "Pere Fonollosa Calduch",
+   "s": "M",
+   "fi": "arbre",
+   "pere": "pl1740",
+   "mere": "pl1741",
+   "note": "Il épouse Barbara Sebastià à Herbeset le 15 janvier 1617.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl871": {
+   "pr": "Barbara Sebastià Blasco",
+   "s": "F",
+   "dec": "3 mai 1663",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "pere": "pl1742",
+   "mere": "pl1743",
+   "note": "Mère d'Agueda Vicenta Fonollosa Sebastià.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl872": {
+   "pr": "Mateu Meseguer",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Miquel Jeroni Meseguer Mitjavila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl873": {
+   "pr": "Marianna Mitjavila",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Miquel Jeroni Meseguer Mitjavila.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl880": {
+   "pr": "Pere Joan Pla",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Le plus ancien Pla de Vallibona dans cette lignée.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl881": {
+   "pr": "Esperança Bonet",
+   "s": "F",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Francesc Domingo Pla Bonet.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl882": {
+   "pr": "Marc Antoni Cortiella",
+   "s": "M",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "note": "Il épouse Esperança Segura à Vallibona le 29 juin 1621.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl883": {
+   "pr": "Esperança Segura",
+   "s": "F",
+   "nl": "Vallibona (Espagne)",
+   "fi": "arbre",
+   "note": "Mère de Gràcia Cortiella Segura.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl1740": {
+   "pr": "Jaume Fonollosa Guimerà",
+   "s": "M",
+   "dec": "après 1628",
+   "fi": "arbre",
+   "pere": "pl3480",
+   "mere": "pl3481",
+   "note": "Père de Pere Fonollosa Calduch.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl1741": {
+   "pr": "Barbara Calduch",
+   "s": "F",
+   "dec": "1621",
+   "dl": "Vallibona",
+   "fi": "arbre",
+   "note": "Mère de Pere Fonollosa Calduch.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl1742": {
+   "pr": "Antoni Sebastià",
+   "s": "M",
+   "fi": "arbre",
+   "note": "Père de Barbara Sebastià Blasco.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl1743": {
+   "pr": "Àgueda Blasco",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Barbara Sebastià Blasco.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl3480": {
+   "pr": "Bertomeu Fonollosa Matamoros",
+   "s": "M",
+   "nais": "vers 1527",
+   "nl": "Vallibona (Espagne)",
+   "dec": "après 1592",
+   "fi": "arbre",
+   "pere": "pl6960",
+   "mere": "pl6961",
+   "note": "Laboureur, et tour à tour justícia, jurat et clavari de Vallibona, c'est-à-dire juge, conseiller et trésorier du village.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl3481": {
+   "pr": "Isabel Guimerà Pascual",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Jaume Fonollosa Guimerà.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027",
+    "Arbre Geneanet milde34, consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl6960": {
+   "pr": "Fonollosa (prénom inconnu)",
+   "s": "M",
+   "nais": "vers 1490",
+   "fi": "arbre",
+   "note": "Père de Bertomeu. L'arbre lui donne un père né vers 1455, sans nom.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
+   ],
+   "documents": []
+  },
+  "pl6961": {
+   "pr": "Matamoros (prénom inconnu)",
+   "s": "F",
+   "fi": "arbre",
+   "note": "Mère de Bertomeu, connue seulement par le second nom de son fils.",
+   "sources": [
+    "Arbre Geneanet fonollosa1 (« Els Fonollosa »), consulté le 1er janvier 2027"
    ],
    "documents": []
   },
